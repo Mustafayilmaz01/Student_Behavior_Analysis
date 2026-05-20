@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 8
+names: ['lookingaround', 'lookingboard', 'lookingcomputer', 'lookingtelephone', 'raising_hand', 'reading', 'sleeping', 'stand']
+
+roboflow:
+  workspace: mustafa-yilmaz-rfhx3
+  project: studentbehaivorinclassroom
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mustafa-yilmaz-rfhx3/studentbehaivorinclassroom/dataset/3

@@ -1,0 +1,10017 @@
+{
+  "output_video": "outputs\\demo_results\\video_20260519_125729.mp4",
+  "processed_at": "20260519_125729",
+  "total_frames": 1739,
+  "video_info": {
+    "fps": 59.98,
+    "width": 1920,
+    "height": 1080
+  },
+  "timeline": [
+    {
+      "frame": 0,
+      "time": 0.0,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 10,
+      "time": 0.17,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 20,
+      "time": 0.33,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 30,
+      "time": 0.5,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 40,
+      "time": 0.67,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 50,
+      "time": 0.83,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 60,
+      "time": 1.0,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 70,
+      "time": 1.17,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 80,
+      "time": 1.33,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 90,
+      "time": 1.5,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 100,
+      "time": 1.67,
+      "total": 13,
+      "reading": 0,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 110,
+      "time": 1.83,
+      "total": 11,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 2
+    },
+    {
+      "frame": 120,
+      "time": 2.0,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 130,
+      "time": 2.17,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 3
+    },
+    {
+      "frame": 140,
+      "time": 2.33,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 7,
+      "lookingboard": 4
+    },
+    {
+      "frame": 150,
+      "time": 2.5,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 7,
+      "lookingboard": 4
+    },
+    {
+      "frame": 160,
+      "time": 2.67,
+      "total": 12,
+      "reading": 1,
+      "lookingaround": 0,
+      "lookingtelephone": 7,
+      "lookingboard": 4
+    },
+    {
+      "frame": 170,
+      "time": 2.83,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 0,
+      "lookingtelephone": 7,
+      "lookingboard": 4
+    },
+    {
+      "frame": 180,
+      "time": 3.0,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 7,
+      "lookingboard": 4
+    },
+    {
+      "frame": 190,
+      "time": 3.17,
+      "total": 12,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 3
+    },
+    {
+      "frame": 200,
+      "time": 3.33,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 3
+    },
+    {
+      "frame": 210,
+      "time": 3.5,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 3
+    },
+    {
+      "frame": 220,
+      "time": 3.67,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 3
+    },
+    {
+      "frame": 230,
+      "time": 3.83,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 0,
+      "lookingtelephone": 8,
+      "lookingboard": 4
+    },
+    {
+      "frame": 240,
+      "time": 4.0,
+      "total": 13,
+      "reading": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 4
+    },
+    {
+      "frame": 250,
+      "time": 4.17,
+      "total": 13,
+      "reading": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 4
+    },
+    {
+      "frame": 260,
+      "time": 4.33,
+      "total": 13,
+      "reading": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 4
+    },
+    {
+      "frame": 270,
+      "time": 4.5,
+      "total": 13,
+      "reading": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 4
+    },
+    {
+      "frame": 280,
+      "time": 4.67,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 0,
+      "lookingtelephone": 8,
+      "lookingboard": 4
+    },
+    {
+      "frame": 290,
+      "time": 4.83,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "lookingboard": 2
+    },
+    {
+      "frame": 300,
+      "time": 5.0,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "lookingboard": 2
+    },
+    {
+      "frame": 310,
+      "time": 5.17,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "lookingboard": 2
+    },
+    {
+      "frame": 320,
+      "time": 5.34,
+      "total": 12,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 2
+    },
+    {
+      "frame": 330,
+      "time": 5.5,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 2
+    },
+    {
+      "frame": 340,
+      "time": 5.67,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 2
+    },
+    {
+      "frame": 350,
+      "time": 5.84,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 8,
+      "lookingboard": 3
+    },
+    {
+      "frame": 360,
+      "time": 6.0,
+      "total": 12,
+      "reading": 1,
+      "lookingaround": 1,
+      "lookingtelephone": 7,
+      "lookingboard": 4
+    },
+    {
+      "frame": 370,
+      "time": 6.17,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 6,
+      "lookingboard": 4
+    },
+    {
+      "frame": 380,
+      "time": 6.34,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 6,
+      "lookingboard": 3
+    },
+    {
+      "frame": 390,
+      "time": 6.5,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 6,
+      "lookingboard": 4
+    },
+    {
+      "frame": 400,
+      "time": 6.67,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 6,
+      "lookingboard": 4
+    },
+    {
+      "frame": 410,
+      "time": 6.84,
+      "total": 13,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 6,
+      "lookingboard": 4
+    },
+    {
+      "frame": 420,
+      "time": 7.0,
+      "total": 12,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 6,
+      "lookingboard": 2
+    },
+    {
+      "frame": 430,
+      "time": 7.17,
+      "total": 12,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 7,
+      "lookingboard": 2
+    },
+    {
+      "frame": 440,
+      "time": 7.34,
+      "total": 12,
+      "reading": 1,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "lookingboard": 1
+    },
+    {
+      "frame": 450,
+      "time": 7.5,
+      "total": 13,
+      "reading": 0,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 460,
+      "time": 7.67,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 470,
+      "time": 7.84,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 480,
+      "time": 8.0,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 490,
+      "time": 8.17,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 500,
+      "time": 8.34,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 510,
+      "time": 8.5,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 520,
+      "time": 8.67,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 530,
+      "time": 8.84,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 540,
+      "time": 9.0,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 550,
+      "time": 9.17,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 560,
+      "time": 9.34,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 570,
+      "time": 9.5,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 580,
+      "time": 9.67,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 590,
+      "time": 9.84,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 600,
+      "time": 10.0,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 610,
+      "time": 10.17,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 620,
+      "time": 10.34,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 630,
+      "time": 10.5,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 640,
+      "time": 10.67,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 650,
+      "time": 10.84,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 660,
+      "time": 11.0,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 670,
+      "time": 11.17,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 680,
+      "time": 11.34,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 2
+    },
+    {
+      "frame": 690,
+      "time": 11.5,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 700,
+      "time": 11.67,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 710,
+      "time": 11.84,
+      "total": 12,
+      "lookingaround": 3,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 720,
+      "time": 12.0,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 730,
+      "time": 12.17,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 740,
+      "time": 12.34,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 750,
+      "time": 12.5,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 760,
+      "time": 12.67,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 9,
+      "lookingboard": 1
+    },
+    {
+      "frame": 770,
+      "time": 12.84,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 10,
+      "sleeping": 0,
+      "lookingboard": 1
+    },
+    {
+      "frame": 780,
+      "time": 13.0,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 1,
+      "lookingboard": 1
+    },
+    {
+      "frame": 790,
+      "time": 13.17,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 1,
+      "lookingboard": 1
+    },
+    {
+      "frame": 800,
+      "time": 13.34,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 810,
+      "time": 13.5,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 820,
+      "time": 13.67,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 830,
+      "time": 13.84,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 840,
+      "time": 14.0,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 850,
+      "time": 14.17,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 860,
+      "time": 14.34,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 870,
+      "time": 14.5,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 880,
+      "time": 14.67,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2,
+      "lookingboard": 0
+    },
+    {
+      "frame": 890,
+      "time": 14.84,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 900,
+      "time": 15.01,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 910,
+      "time": 15.17,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 920,
+      "time": 15.34,
+      "total": 13,
+      "lookingtelephone": 8,
+      "lookingaround": 3,
+      "sleeping": 2
+    },
+    {
+      "frame": 930,
+      "time": 15.51,
+      "total": 13,
+      "lookingtelephone": 8,
+      "lookingaround": 3,
+      "sleeping": 2
+    },
+    {
+      "frame": 940,
+      "time": 15.67,
+      "total": 13,
+      "lookingtelephone": 8,
+      "lookingaround": 3,
+      "sleeping": 2
+    },
+    {
+      "frame": 950,
+      "time": 15.84,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 960,
+      "time": 16.01,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 970,
+      "time": 16.17,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 980,
+      "time": 16.34,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 990,
+      "time": 16.51,
+      "total": 12,
+      "lookingaround": 3,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 1000,
+      "time": 16.67,
+      "total": 11,
+      "lookingaround": 3,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 1010,
+      "time": 16.84,
+      "total": 12,
+      "lookingaround": 3,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 1020,
+      "time": 17.01,
+      "total": 11,
+      "lookingaround": 3,
+      "lookingtelephone": 7,
+      "sleeping": 2
+    },
+    {
+      "frame": 1030,
+      "time": 17.17,
+      "total": 11,
+      "lookingaround": 3,
+      "lookingtelephone": 6,
+      "sleeping": 2
+    },
+    {
+      "frame": 1040,
+      "time": 17.34,
+      "total": 11,
+      "lookingaround": 3,
+      "lookingtelephone": 6,
+      "sleeping": 2
+    },
+    {
+      "frame": 1050,
+      "time": 17.51,
+      "total": 11,
+      "lookingaround": 4,
+      "lookingtelephone": 6,
+      "sleeping": 2
+    },
+    {
+      "frame": 1060,
+      "time": 17.67,
+      "total": 11,
+      "lookingaround": 3,
+      "lookingtelephone": 6,
+      "sleeping": 2
+    },
+    {
+      "frame": 1070,
+      "time": 17.84,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 6,
+      "sleeping": 2
+    },
+    {
+      "frame": 1080,
+      "time": 18.01,
+      "total": 12,
+      "lookingaround": 4,
+      "lookingtelephone": 7,
+      "sleeping": 2
+    },
+    {
+      "frame": 1090,
+      "time": 18.17,
+      "total": 13,
+      "lookingaround": 4,
+      "lookingtelephone": 7,
+      "sleeping": 2
+    },
+    {
+      "frame": 1100,
+      "time": 18.34,
+      "total": 12,
+      "lookingaround": 3,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 1110,
+      "time": 18.51,
+      "total": 11,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 1120,
+      "time": 18.67,
+      "total": 11,
+      "lookingaround": 1,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 1130,
+      "time": 18.84,
+      "total": 11,
+      "lookingaround": 1,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 1140,
+      "time": 19.01,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 1150,
+      "time": 19.17,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1160,
+      "time": 19.34,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1170,
+      "time": 19.51,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1180,
+      "time": 19.67,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1190,
+      "time": 19.84,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1200,
+      "time": 20.01,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1210,
+      "time": 20.17,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1220,
+      "time": 20.34,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1230,
+      "time": 20.51,
+      "total": 12,
+      "lookingaround": 1,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1240,
+      "time": 20.67,
+      "total": 12,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 1250,
+      "time": 20.84,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 1260,
+      "time": 21.01,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1270,
+      "time": 21.17,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1280,
+      "time": 21.34,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1290,
+      "time": 21.51,
+      "total": 13,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1300,
+      "time": 21.67,
+      "total": 11,
+      "lookingaround": 2,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1310,
+      "time": 21.84,
+      "total": 12,
+      "lookingaround": 1,
+      "lookingtelephone": 8,
+      "sleeping": 2
+    },
+    {
+      "frame": 1320,
+      "time": 22.01,
+      "total": 13,
+      "lookingaround": 1,
+      "lookingtelephone": 9,
+      "sleeping": 2
+    },
+    {
+      "frame": 1330,
+      "time": 22.17,
+      "total": 13,
+      "lookingaround": 1,
+      "lookingtelephone": 9,
+      "sleeping": 2,
+      "lookingboard": 0
+    },
+    {
+      "frame": 1340,
+      "time": 22.34,
+      "total": 13,
+      "lookingaround": 1,
+      "lookingtelephone": 9,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 1350,
+      "time": 22.51,
+      "total": 13,
+      "lookingaround": 1,
+      "lookingtelephone": 9,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 1360,
+      "time": 22.67,
+      "total": 13,
+      "lookingaround": 1,
+      "lookingtelephone": 9,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 1370,
+      "time": 22.84,
+      "total": 13,
+      "lookingaround": 1,
+      "lookingtelephone": 9,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 1380,
+      "time": 23.01,
+      "total": 12,
+      "lookingaround": 0,
+      "lookingtelephone": 9,
+      "sleeping": 2,
+      "lookingboard": 1
+    },
+    {
+      "frame": 1390,
+      "time": 23.17,
+      "total": 12,
+      "lookingaround": 0,
+      "lookingtelephone": 9,
+      "sleeping": 2,
+      "lookingboard": 0
+    },
+    {
+      "frame": 1400,
+      "time": 23.34,
+      "total": 12,
+      "lookingaround": 1,
+      "lookingtelephone": 9,
+      "sleeping": 1,
+      "lookingboard": 0
+    },
+    {
+      "frame": 1410,
+      "time": 23.51,
+      "total": 13,
+      "lookingaround": 1,
+      "lookingtelephone": 10,
+      "sleeping": 1,
+      "lookingboard": 0
+    },
+    {
+      "frame": 1420,
+      "time": 23.67,
+      "total": 12,
+      "lookingaround": 4,
+      "lookingtelephone": 8,
+      "sleeping": 1,
+      "lookingboard": 0
+    },
+    {
+      "frame": 1430,
+      "time": 23.84,
+      "total": 12,
+      "lookingaround": 4,
+      "lookingtelephone": 8,
+      "sleeping": 1
+    },
+    {
+      "frame": 1440,
+      "time": 24.01,
+      "total": 12,
+      "lookingaround": 4,
+      "lookingtelephone": 7,
+      "sleeping": 1
+    },
+    {
+      "frame": 1450,
+      "time": 24.17,
+      "total": 11,
+      "lookingaround": 4,
+      "lookingtelephone": 7,
+      "sleeping": 0,
+      "lookingboard": 0
+    },
+    {
+      "frame": 1460,
+      "time": 24.34,
+      "total": 12,
+      "reading": 0,
+      "lookingaround": 3,
+      "lookingtelephone": 7,
+      "lookingboard": 2
+    },
+    {
+      "frame": 1470,
+      "time": 24.51,
+      "total": 10,
+      "reading": 1,
+      "lookingaround": 3,
+      "lookingtelephone": 6,
+      "lookingboard": 2
+    },
+    {
+      "frame": 1480,
+      "time": 24.67,
+      "total": 10,
+      "reading": 0,
+      "lookingaround": 4,
+      "lookingtelephone": 4,
+      "lookingboard": 2
+    },
+    {
+      "frame": 1490,
+      "time": 24.84,
+      "total": 11,
+      "reading": 0,
+      "lookingaround": 3,
+      "lookingtelephone": 2,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1500,
+      "time": 25.01,
+      "total": 10,
+      "reading": 0,
+      "lookingaround": 4,
+      "lookingtelephone": 2,
+      "lookingboard": 5
+    },
+    {
+      "frame": 1510,
+      "time": 25.18,
+      "total": 10,
+      "lookingtelephone": 2,
+      "lookingaround": 4,
+      "lookingboard": 5
+    },
+    {
+      "frame": 1520,
+      "time": 25.34,
+      "total": 10,
+      "lookingtelephone": 1,
+      "lookingaround": 4,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1530,
+      "time": 25.51,
+      "total": 9,
+      "reading": 0,
+      "lookingtelephone": 1,
+      "lookingaround": 4,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1540,
+      "time": 25.68,
+      "total": 9,
+      "reading": 0,
+      "lookingaround": 4,
+      "lookingtelephone": 2,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1550,
+      "time": 25.84,
+      "total": 10,
+      "reading": 1,
+      "lookingtelephone": 2,
+      "lookingaround": 3,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1560,
+      "time": 26.01,
+      "total": 9,
+      "reading": 1,
+      "lookingtelephone": 2,
+      "lookingaround": 3,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1570,
+      "time": 26.18,
+      "total": 10,
+      "reading": 0,
+      "lookingtelephone": 2,
+      "lookingaround": 2,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1580,
+      "time": 26.34,
+      "total": 10,
+      "lookingaround": 3,
+      "lookingtelephone": 3,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1590,
+      "time": 26.51,
+      "total": 11,
+      "lookingaround": 3,
+      "lookingtelephone": 3,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1600,
+      "time": 26.68,
+      "total": 11,
+      "lookingaround": 4,
+      "lookingtelephone": 3,
+      "lookingboard": 3
+    },
+    {
+      "frame": 1610,
+      "time": 26.84,
+      "total": 11,
+      "lookingaround": 4,
+      "lookingtelephone": 3,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1620,
+      "time": 27.01,
+      "total": 11,
+      "lookingtelephone": 3,
+      "lookingaround": 4,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1630,
+      "time": 27.18,
+      "total": 11,
+      "lookingaround": 4,
+      "lookingtelephone": 4,
+      "lookingboard": 3
+    },
+    {
+      "frame": 1640,
+      "time": 27.34,
+      "total": 10,
+      "lookingaround": 3,
+      "lookingtelephone": 4,
+      "lookingboard": 4
+    },
+    {
+      "frame": 1650,
+      "time": 27.51,
+      "total": 11,
+      "lookingaround": 4,
+      "lookingtelephone": 4,
+      "lookingboard": 3
+    },
+    {
+      "frame": 1660,
+      "time": 27.68,
+      "total": 11,
+      "lookingaround": 5,
+      "lookingtelephone": 4,
+      "lookingboard": 2
+    },
+    {
+      "frame": 1670,
+      "time": 27.84,
+      "total": 11,
+      "lookingaround": 5,
+      "lookingtelephone": 4,
+      "lookingboard": 2
+    },
+    {
+      "frame": 1680,
+      "time": 28.01,
+      "total": 12,
+      "lookingaround": 5,
+      "lookingtelephone": 4,
+      "lookingboard": 2
+    },
+    {
+      "frame": 1690,
+      "time": 28.18,
+      "total": 11,
+      "lookingaround": 4,
+      "lookingtelephone": 6,
+      "lookingboard": 2
+    },
+    {
+      "frame": 1700,
+      "time": 28.34,
+      "total": 11,
+      "lookingaround": 4,
+      "lookingtelephone": 6,
+      "lookingboard": 2
+    },
+    {
+      "frame": 1710,
+      "time": 28.51,
+      "total": 13,
+      "lookingaround": 3,
+      "lookingtelephone": 6,
+      "lookingboard": 2
+    },
+    {
+      "frame": 1720,
+      "time": 28.68,
+      "total": 12,
+      "lookingaround": 4,
+      "lookingtelephone": 7,
+      "sleeping": 0,
+      "lookingboard": 2
+    },
+    {
+      "frame": 1730,
+      "time": 28.84,
+      "total": 11,
+      "lookingaround": 4,
+      "lookingtelephone": 6,
+      "sleeping": 1,
+      "lookingboard": 1
+    }
+  ],
+  "student_history": {
+    "1": [
+      [
+        0.0,
+        "lookingtelephone"
+      ],
+      [
+        0.17,
+        "lookingtelephone"
+      ],
+      [
+        0.33,
+        "lookingtelephone"
+      ],
+      [
+        0.5,
+        "lookingtelephone"
+      ],
+      [
+        0.67,
+        "lookingtelephone"
+      ],
+      [
+        0.83,
+        "lookingtelephone"
+      ],
+      [
+        1.0,
+        "lookingtelephone"
+      ],
+      [
+        1.17,
+        "lookingtelephone"
+      ],
+      [
+        1.33,
+        "lookingtelephone"
+      ],
+      [
+        1.5,
+        "lookingtelephone"
+      ],
+      [
+        1.67,
+        "lookingtelephone"
+      ],
+      [
+        1.83,
+        "lookingtelephone"
+      ],
+      [
+        2.0,
+        "lookingtelephone"
+      ],
+      [
+        2.17,
+        "lookingtelephone"
+      ],
+      [
+        2.33,
+        "lookingtelephone"
+      ],
+      [
+        2.5,
+        "lookingtelephone"
+      ],
+      [
+        2.67,
+        "lookingtelephone"
+      ],
+      [
+        2.83,
+        "lookingtelephone"
+      ],
+      [
+        3.0,
+        "lookingtelephone"
+      ],
+      [
+        3.17,
+        "lookingtelephone"
+      ],
+      [
+        3.33,
+        "lookingtelephone"
+      ],
+      [
+        3.5,
+        "lookingtelephone"
+      ],
+      [
+        3.67,
+        "lookingtelephone"
+      ],
+      [
+        3.83,
+        "lookingtelephone"
+      ],
+      [
+        4.0,
+        "lookingtelephone"
+      ],
+      [
+        4.17,
+        "lookingtelephone"
+      ],
+      [
+        4.33,
+        "lookingtelephone"
+      ],
+      [
+        4.5,
+        "lookingtelephone"
+      ],
+      [
+        4.67,
+        "lookingtelephone"
+      ],
+      [
+        4.83,
+        "lookingtelephone"
+      ],
+      [
+        5.0,
+        "lookingtelephone"
+      ],
+      [
+        5.17,
+        "lookingtelephone"
+      ],
+      [
+        5.34,
+        "lookingtelephone"
+      ],
+      [
+        5.5,
+        "lookingtelephone"
+      ],
+      [
+        5.67,
+        "lookingtelephone"
+      ],
+      [
+        5.84,
+        "lookingtelephone"
+      ],
+      [
+        6.0,
+        "lookingaround"
+      ],
+      [
+        6.17,
+        "lookingaround"
+      ],
+      [
+        6.34,
+        "lookingaround"
+      ],
+      [
+        6.5,
+        "lookingboard"
+      ],
+      [
+        6.67,
+        "lookingboard"
+      ],
+      [
+        6.84,
+        "lookingboard"
+      ],
+      [
+        7.0,
+        "lookingboard"
+      ],
+      [
+        7.17,
+        "lookingaround"
+      ],
+      [
+        7.34,
+        "lookingaround"
+      ],
+      [
+        7.5,
+        "lookingaround"
+      ],
+      [
+        7.67,
+        "lookingaround"
+      ],
+      [
+        7.84,
+        "lookingaround"
+      ],
+      [
+        8.0,
+        "lookingaround"
+      ],
+      [
+        8.17,
+        "lookingaround"
+      ],
+      [
+        8.34,
+        "lookingaround"
+      ],
+      [
+        8.5,
+        "lookingaround"
+      ],
+      [
+        8.67,
+        "lookingaround"
+      ],
+      [
+        8.84,
+        "lookingaround"
+      ],
+      [
+        9.0,
+        "lookingaround"
+      ],
+      [
+        9.17,
+        "lookingaround"
+      ],
+      [
+        9.34,
+        "lookingaround"
+      ],
+      [
+        9.5,
+        "lookingaround"
+      ],
+      [
+        9.67,
+        "lookingaround"
+      ],
+      [
+        9.84,
+        "lookingaround"
+      ],
+      [
+        10.0,
+        "lookingaround"
+      ],
+      [
+        10.17,
+        "lookingaround"
+      ],
+      [
+        10.34,
+        "lookingaround"
+      ],
+      [
+        10.5,
+        "lookingaround"
+      ],
+      [
+        10.67,
+        "lookingaround"
+      ],
+      [
+        10.84,
+        "lookingaround"
+      ],
+      [
+        11.0,
+        "lookingaround"
+      ],
+      [
+        11.17,
+        "lookingaround"
+      ],
+      [
+        11.34,
+        "lookingaround"
+      ],
+      [
+        11.5,
+        "lookingaround"
+      ],
+      [
+        11.67,
+        "lookingaround"
+      ],
+      [
+        11.84,
+        "lookingaround"
+      ],
+      [
+        12.0,
+        "lookingaround"
+      ],
+      [
+        12.17,
+        "lookingaround"
+      ],
+      [
+        12.34,
+        "lookingaround"
+      ],
+      [
+        12.5,
+        "lookingaround"
+      ],
+      [
+        12.67,
+        "lookingtelephone"
+      ],
+      [
+        12.84,
+        "lookingtelephone"
+      ],
+      [
+        13.17,
+        "sleeping"
+      ],
+      [
+        13.34,
+        "sleeping"
+      ],
+      [
+        13.5,
+        "sleeping"
+      ],
+      [
+        13.67,
+        "sleeping"
+      ],
+      [
+        13.84,
+        "sleeping"
+      ],
+      [
+        14.0,
+        "sleeping"
+      ],
+      [
+        14.17,
+        "sleeping"
+      ],
+      [
+        14.34,
+        "sleeping"
+      ],
+      [
+        14.5,
+        "sleeping"
+      ],
+      [
+        14.67,
+        "sleeping"
+      ],
+      [
+        14.84,
+        "sleeping"
+      ],
+      [
+        15.01,
+        "sleeping"
+      ],
+      [
+        15.17,
+        "sleeping"
+      ],
+      [
+        15.34,
+        "sleeping"
+      ],
+      [
+        15.51,
+        "sleeping"
+      ],
+      [
+        15.67,
+        "sleeping"
+      ],
+      [
+        15.84,
+        "sleeping"
+      ],
+      [
+        16.01,
+        "sleeping"
+      ],
+      [
+        16.17,
+        "sleeping"
+      ],
+      [
+        16.34,
+        "sleeping"
+      ],
+      [
+        16.51,
+        "sleeping"
+      ],
+      [
+        16.67,
+        "sleeping"
+      ],
+      [
+        16.84,
+        "sleeping"
+      ],
+      [
+        17.01,
+        "sleeping"
+      ],
+      [
+        17.17,
+        "sleeping"
+      ],
+      [
+        17.34,
+        "sleeping"
+      ],
+      [
+        17.51,
+        "sleeping"
+      ],
+      [
+        17.67,
+        "sleeping"
+      ],
+      [
+        17.84,
+        "sleeping"
+      ],
+      [
+        18.01,
+        "sleeping"
+      ],
+      [
+        18.17,
+        "sleeping"
+      ],
+      [
+        18.34,
+        "sleeping"
+      ],
+      [
+        18.51,
+        "sleeping"
+      ],
+      [
+        18.67,
+        "sleeping"
+      ],
+      [
+        18.84,
+        "sleeping"
+      ],
+      [
+        19.01,
+        "sleeping"
+      ],
+      [
+        19.17,
+        "sleeping"
+      ],
+      [
+        19.34,
+        "sleeping"
+      ],
+      [
+        19.51,
+        "sleeping"
+      ],
+      [
+        19.67,
+        "sleeping"
+      ],
+      [
+        19.84,
+        "sleeping"
+      ],
+      [
+        20.01,
+        "sleeping"
+      ],
+      [
+        20.17,
+        "sleeping"
+      ],
+      [
+        20.34,
+        "sleeping"
+      ],
+      [
+        20.51,
+        "sleeping"
+      ],
+      [
+        20.67,
+        "sleeping"
+      ],
+      [
+        20.84,
+        "sleeping"
+      ],
+      [
+        21.01,
+        "sleeping"
+      ],
+      [
+        21.17,
+        "sleeping"
+      ],
+      [
+        21.34,
+        "sleeping"
+      ],
+      [
+        21.51,
+        "sleeping"
+      ],
+      [
+        21.67,
+        "sleeping"
+      ],
+      [
+        21.84,
+        "sleeping"
+      ],
+      [
+        22.01,
+        "sleeping"
+      ],
+      [
+        22.17,
+        "sleeping"
+      ],
+      [
+        22.34,
+        "sleeping"
+      ],
+      [
+        22.51,
+        "sleeping"
+      ],
+      [
+        22.67,
+        "sleeping"
+      ],
+      [
+        22.84,
+        "sleeping"
+      ],
+      [
+        23.01,
+        "sleeping"
+      ],
+      [
+        23.17,
+        "sleeping"
+      ],
+      [
+        23.34,
+        "sleeping"
+      ],
+      [
+        23.51,
+        "sleeping"
+      ],
+      [
+        23.67,
+        "sleeping"
+      ],
+      [
+        23.84,
+        "sleeping"
+      ],
+      [
+        24.01,
+        "lookingtelephone"
+      ],
+      [
+        24.17,
+        "lookingtelephone"
+      ],
+      [
+        24.34,
+        "lookingtelephone"
+      ],
+      [
+        24.51,
+        "lookingaround"
+      ],
+      [
+        24.67,
+        "lookingboard"
+      ],
+      [
+        24.84,
+        "lookingboard"
+      ],
+      [
+        25.01,
+        "lookingboard"
+      ],
+      [
+        25.18,
+        "lookingboard"
+      ],
+      [
+        25.34,
+        "lookingboard"
+      ],
+      [
+        25.51,
+        "lookingboard"
+      ],
+      [
+        25.68,
+        "lookingboard"
+      ],
+      [
+        25.84,
+        "lookingboard"
+      ],
+      [
+        26.01,
+        "lookingboard"
+      ],
+      [
+        26.18,
+        "lookingboard"
+      ],
+      [
+        26.34,
+        "lookingboard"
+      ],
+      [
+        26.51,
+        "lookingaround"
+      ],
+      [
+        26.68,
+        "lookingaround"
+      ],
+      [
+        26.84,
+        "lookingaround"
+      ],
+      [
+        27.01,
+        "lookingtelephone"
+      ],
+      [
+        27.18,
+        "lookingtelephone"
+      ],
+      [
+        27.34,
+        "lookingtelephone"
+      ],
+      [
+        27.51,
+        "lookingtelephone"
+      ],
+      [
+        27.68,
+        "lookingtelephone"
+      ],
+      [
+        27.84,
+        "lookingtelephone"
+      ],
+      [
+        28.01,
+        "lookingtelephone"
+      ],
+      [
+        28.18,
+        "lookingtelephone"
+      ],
+      [
+        28.34,
+        "lookingtelephone"
+      ],
+      [
+        28.51,
+        "lookingtelephone"
+      ],
+      [
+        28.68,
+        "lookingtelephone"
+      ],
+      [
+        28.84,
+        "lookingtelephone"
+      ]
+    ],
+    "2": [
+      [
+        0.0,
+        "lookingtelephone"
+      ],
+      [
+        0.17,
+        "lookingtelephone"
+      ],
+      [
+        0.33,
+        "lookingtelephone"
+      ],
+      [
+        0.5,
+        "lookingtelephone"
+      ],
+      [
+        0.67,
+        "lookingtelephone"
+      ],
+      [
+        0.83,
+        "lookingtelephone"
+      ],
+      [
+        1.0,
+        "lookingtelephone"
+      ],
+      [
+        1.17,
+        "lookingtelephone"
+      ],
+      [
+        1.33,
+        "lookingtelephone"
+      ],
+      [
+        1.5,
+        "lookingtelephone"
+      ],
+      [
+        1.67,
+        "lookingtelephone"
+      ],
+      [
+        1.83,
+        "lookingtelephone"
+      ],
+      [
+        2.0,
+        "lookingtelephone"
+      ],
+      [
+        2.17,
+        "lookingtelephone"
+      ],
+      [
+        2.33,
+        "lookingtelephone"
+      ],
+      [
+        2.5,
+        "lookingtelephone"
+      ],
+      [
+        2.67,
+        "lookingtelephone"
+      ],
+      [
+        2.83,
+        "lookingtelephone"
+      ],
+      [
+        3.0,
+        "lookingtelephone"
+      ],
+      [
+        3.17,
+        "lookingtelephone"
+      ],
+      [
+        3.33,
+        "lookingtelephone"
+      ],
+      [
+        3.5,
+        "lookingtelephone"
+      ],
+      [
+        3.67,
+        "lookingtelephone"
+      ],
+      [
+        3.83,
+        "lookingtelephone"
+      ],
+      [
+        4.0,
+        "lookingtelephone"
+      ],
+      [
+        4.17,
+        "lookingtelephone"
+      ],
+      [
+        4.33,
+        "lookingtelephone"
+      ],
+      [
+        4.5,
+        "lookingtelephone"
+      ],
+      [
+        4.67,
+        "lookingtelephone"
+      ],
+      [
+        4.83,
+        "lookingtelephone"
+      ],
+      [
+        5.0,
+        "lookingtelephone"
+      ],
+      [
+        5.17,
+        "lookingtelephone"
+      ],
+      [
+        5.34,
+        "lookingtelephone"
+      ],
+      [
+        5.5,
+        "lookingtelephone"
+      ],
+      [
+        5.67,
+        "lookingtelephone"
+      ],
+      [
+        5.84,
+        "lookingtelephone"
+      ],
+      [
+        6.0,
+        "lookingtelephone"
+      ],
+      [
+        6.17,
+        "lookingtelephone"
+      ],
+      [
+        6.34,
+        "lookingtelephone"
+      ],
+      [
+        6.5,
+        "lookingtelephone"
+      ],
+      [
+        6.67,
+        "lookingtelephone"
+      ],
+      [
+        6.84,
+        "lookingtelephone"
+      ],
+      [
+        7.0,
+        "lookingtelephone"
+      ],
+      [
+        7.17,
+        "lookingtelephone"
+      ],
+      [
+        7.34,
+        "lookingtelephone"
+      ],
+      [
+        7.5,
+        "lookingtelephone"
+      ],
+      [
+        7.67,
+        "lookingtelephone"
+      ],
+      [
+        7.84,
+        "lookingtelephone"
+      ],
+      [
+        8.0,
+        "lookingtelephone"
+      ],
+      [
+        8.17,
+        "lookingtelephone"
+      ],
+      [
+        8.34,
+        "lookingtelephone"
+      ],
+      [
+        8.5,
+        "lookingtelephone"
+      ],
+      [
+        8.67,
+        "lookingtelephone"
+      ],
+      [
+        8.84,
+        "lookingtelephone"
+      ],
+      [
+        9.0,
+        "lookingtelephone"
+      ],
+      [
+        9.17,
+        "lookingtelephone"
+      ],
+      [
+        9.34,
+        "lookingtelephone"
+      ],
+      [
+        9.5,
+        "lookingtelephone"
+      ],
+      [
+        9.67,
+        "lookingtelephone"
+      ],
+      [
+        9.84,
+        "lookingtelephone"
+      ],
+      [
+        10.0,
+        "lookingtelephone"
+      ],
+      [
+        10.17,
+        "lookingtelephone"
+      ],
+      [
+        10.34,
+        "lookingtelephone"
+      ],
+      [
+        10.5,
+        "lookingtelephone"
+      ],
+      [
+        10.67,
+        "lookingtelephone"
+      ],
+      [
+        10.84,
+        "lookingtelephone"
+      ],
+      [
+        11.0,
+        "lookingtelephone"
+      ],
+      [
+        11.17,
+        "lookingtelephone"
+      ],
+      [
+        11.34,
+        "lookingtelephone"
+      ],
+      [
+        11.5,
+        "lookingtelephone"
+      ],
+      [
+        11.67,
+        "lookingtelephone"
+      ],
+      [
+        11.84,
+        "lookingtelephone"
+      ],
+      [
+        12.0,
+        "lookingtelephone"
+      ],
+      [
+        12.17,
+        "lookingtelephone"
+      ],
+      [
+        12.34,
+        "lookingtelephone"
+      ],
+      [
+        12.5,
+        "lookingtelephone"
+      ],
+      [
+        12.67,
+        "lookingtelephone"
+      ],
+      [
+        12.84,
+        "lookingtelephone"
+      ],
+      [
+        13.0,
+        "lookingtelephone"
+      ],
+      [
+        13.17,
+        "lookingtelephone"
+      ],
+      [
+        13.34,
+        "lookingtelephone"
+      ],
+      [
+        13.5,
+        "lookingtelephone"
+      ],
+      [
+        13.67,
+        "lookingtelephone"
+      ],
+      [
+        13.84,
+        "lookingtelephone"
+      ],
+      [
+        14.0,
+        "lookingtelephone"
+      ],
+      [
+        14.17,
+        "lookingtelephone"
+      ],
+      [
+        14.34,
+        "lookingtelephone"
+      ],
+      [
+        14.5,
+        "lookingtelephone"
+      ],
+      [
+        14.67,
+        "lookingtelephone"
+      ],
+      [
+        14.84,
+        "lookingtelephone"
+      ],
+      [
+        15.01,
+        "lookingtelephone"
+      ],
+      [
+        15.17,
+        "lookingtelephone"
+      ],
+      [
+        15.34,
+        "lookingtelephone"
+      ],
+      [
+        15.51,
+        "lookingtelephone"
+      ],
+      [
+        15.67,
+        "lookingtelephone"
+      ],
+      [
+        15.84,
+        "lookingtelephone"
+      ],
+      [
+        16.01,
+        "lookingtelephone"
+      ],
+      [
+        16.17,
+        "lookingtelephone"
+      ],
+      [
+        16.34,
+        "lookingtelephone"
+      ],
+      [
+        16.51,
+        "lookingtelephone"
+      ],
+      [
+        16.67,
+        "lookingtelephone"
+      ],
+      [
+        16.84,
+        "lookingtelephone"
+      ],
+      [
+        17.01,
+        "lookingtelephone"
+      ],
+      [
+        17.17,
+        "lookingtelephone"
+      ],
+      [
+        17.34,
+        "lookingtelephone"
+      ],
+      [
+        17.51,
+        "lookingtelephone"
+      ],
+      [
+        17.67,
+        "lookingtelephone"
+      ],
+      [
+        17.84,
+        "lookingtelephone"
+      ],
+      [
+        18.01,
+        "lookingtelephone"
+      ],
+      [
+        18.17,
+        "lookingtelephone"
+      ],
+      [
+        18.34,
+        "lookingtelephone"
+      ],
+      [
+        18.51,
+        "lookingtelephone"
+      ],
+      [
+        18.67,
+        "lookingtelephone"
+      ],
+      [
+        18.84,
+        "lookingtelephone"
+      ],
+      [
+        19.01,
+        "lookingtelephone"
+      ],
+      [
+        19.17,
+        "lookingtelephone"
+      ],
+      [
+        19.34,
+        "lookingtelephone"
+      ],
+      [
+        19.51,
+        "lookingtelephone"
+      ],
+      [
+        19.67,
+        "lookingtelephone"
+      ],
+      [
+        19.84,
+        "lookingtelephone"
+      ],
+      [
+        20.01,
+        "lookingtelephone"
+      ],
+      [
+        20.17,
+        "lookingtelephone"
+      ],
+      [
+        20.34,
+        "lookingtelephone"
+      ],
+      [
+        20.51,
+        "lookingtelephone"
+      ],
+      [
+        20.67,
+        "lookingtelephone"
+      ],
+      [
+        20.84,
+        "lookingtelephone"
+      ],
+      [
+        21.01,
+        "lookingtelephone"
+      ],
+      [
+        21.17,
+        "lookingtelephone"
+      ],
+      [
+        21.34,
+        "lookingtelephone"
+      ],
+      [
+        21.51,
+        "lookingtelephone"
+      ],
+      [
+        21.67,
+        "lookingtelephone"
+      ],
+      [
+        21.84,
+        "lookingtelephone"
+      ],
+      [
+        22.01,
+        "lookingtelephone"
+      ],
+      [
+        22.17,
+        "lookingtelephone"
+      ],
+      [
+        22.34,
+        "lookingtelephone"
+      ],
+      [
+        22.51,
+        "lookingtelephone"
+      ],
+      [
+        22.67,
+        "lookingtelephone"
+      ],
+      [
+        22.84,
+        "lookingtelephone"
+      ],
+      [
+        23.01,
+        "lookingtelephone"
+      ],
+      [
+        23.17,
+        "lookingtelephone"
+      ],
+      [
+        23.34,
+        "lookingtelephone"
+      ],
+      [
+        23.51,
+        "lookingtelephone"
+      ],
+      [
+        23.67,
+        "lookingtelephone"
+      ],
+      [
+        23.84,
+        "lookingaround"
+      ],
+      [
+        24.34,
+        "reading"
+      ],
+      [
+        24.51,
+        "reading"
+      ],
+      [
+        24.67,
+        "reading"
+      ],
+      [
+        24.84,
+        "lookingboard"
+      ],
+      [
+        25.01,
+        "lookingboard"
+      ],
+      [
+        25.18,
+        "lookingboard"
+      ],
+      [
+        25.34,
+        "lookingboard"
+      ],
+      [
+        25.51,
+        "reading"
+      ],
+      [
+        25.68,
+        "reading"
+      ],
+      [
+        25.84,
+        "reading"
+      ],
+      [
+        26.01,
+        "reading"
+      ],
+      [
+        26.18,
+        "lookingtelephone"
+      ],
+      [
+        26.34,
+        "lookingtelephone"
+      ],
+      [
+        26.51,
+        "lookingtelephone"
+      ],
+      [
+        26.68,
+        "lookingtelephone"
+      ],
+      [
+        26.84,
+        "lookingaround"
+      ],
+      [
+        27.01,
+        "lookingaround"
+      ],
+      [
+        27.18,
+        "lookingaround"
+      ],
+      [
+        27.34,
+        "lookingaround"
+      ],
+      [
+        27.51,
+        "lookingaround"
+      ],
+      [
+        27.68,
+        "lookingaround"
+      ],
+      [
+        27.84,
+        "lookingaround"
+      ],
+      [
+        28.01,
+        "lookingaround"
+      ],
+      [
+        28.18,
+        "lookingaround"
+      ],
+      [
+        28.34,
+        "lookingaround"
+      ],
+      [
+        28.51,
+        "lookingaround"
+      ],
+      [
+        28.68,
+        "lookingaround"
+      ],
+      [
+        28.84,
+        "lookingaround"
+      ]
+    ],
+    "3": [
+      [
+        0.0,
+        "lookingaround"
+      ],
+      [
+        0.17,
+        "lookingaround"
+      ],
+      [
+        0.33,
+        "lookingaround"
+      ],
+      [
+        0.5,
+        "lookingaround"
+      ],
+      [
+        0.67,
+        "lookingaround"
+      ],
+      [
+        0.83,
+        "lookingaround"
+      ],
+      [
+        1.0,
+        "lookingaround"
+      ],
+      [
+        1.17,
+        "lookingaround"
+      ],
+      [
+        1.33,
+        "lookingaround"
+      ],
+      [
+        1.5,
+        "lookingaround"
+      ],
+      [
+        1.67,
+        "lookingaround"
+      ],
+      [
+        1.83,
+        "lookingaround"
+      ],
+      [
+        2.0,
+        "lookingaround"
+      ],
+      [
+        2.17,
+        "lookingaround"
+      ],
+      [
+        2.33,
+        "lookingboard"
+      ],
+      [
+        2.5,
+        "lookingboard"
+      ],
+      [
+        2.67,
+        "lookingboard"
+      ],
+      [
+        2.83,
+        "lookingaround"
+      ],
+      [
+        3.0,
+        "lookingaround"
+      ],
+      [
+        3.17,
+        "lookingaround"
+      ],
+      [
+        3.33,
+        "lookingaround"
+      ],
+      [
+        3.5,
+        "lookingaround"
+      ],
+      [
+        3.67,
+        "lookingaround"
+      ],
+      [
+        3.83,
+        "lookingboard"
+      ],
+      [
+        4.0,
+        "lookingboard"
+      ],
+      [
+        4.17,
+        "lookingboard"
+      ],
+      [
+        4.33,
+        "lookingboard"
+      ],
+      [
+        4.5,
+        "lookingboard"
+      ],
+      [
+        4.67,
+        "lookingaround"
+      ],
+      [
+        4.83,
+        "lookingaround"
+      ],
+      [
+        5.0,
+        "lookingaround"
+      ],
+      [
+        5.17,
+        "lookingboard"
+      ],
+      [
+        5.34,
+        "lookingboard"
+      ],
+      [
+        5.5,
+        "lookingboard"
+      ],
+      [
+        5.67,
+        "lookingboard"
+      ],
+      [
+        5.84,
+        "lookingboard"
+      ],
+      [
+        6.0,
+        "lookingboard"
+      ],
+      [
+        6.17,
+        "lookingboard"
+      ],
+      [
+        6.34,
+        "lookingboard"
+      ],
+      [
+        6.5,
+        "lookingboard"
+      ],
+      [
+        6.67,
+        "lookingboard"
+      ],
+      [
+        6.84,
+        "lookingaround"
+      ],
+      [
+        7.0,
+        "lookingboard"
+      ],
+      [
+        7.17,
+        "lookingboard"
+      ],
+      [
+        7.34,
+        "lookingboard"
+      ],
+      [
+        7.5,
+        "lookingboard"
+      ],
+      [
+        7.67,
+        "lookingboard"
+      ],
+      [
+        7.84,
+        "lookingaround"
+      ],
+      [
+        8.0,
+        "lookingboard"
+      ],
+      [
+        8.17,
+        "lookingboard"
+      ],
+      [
+        8.34,
+        "lookingboard"
+      ],
+      [
+        8.5,
+        "lookingboard"
+      ],
+      [
+        8.67,
+        "lookingboard"
+      ],
+      [
+        8.84,
+        "lookingboard"
+      ],
+      [
+        9.0,
+        "lookingboard"
+      ],
+      [
+        9.17,
+        "lookingboard"
+      ],
+      [
+        9.34,
+        "lookingboard"
+      ],
+      [
+        9.5,
+        "lookingboard"
+      ],
+      [
+        9.67,
+        "lookingboard"
+      ],
+      [
+        9.84,
+        "lookingboard"
+      ],
+      [
+        10.0,
+        "lookingboard"
+      ],
+      [
+        10.17,
+        "lookingboard"
+      ],
+      [
+        10.34,
+        "lookingboard"
+      ],
+      [
+        10.5,
+        "lookingboard"
+      ],
+      [
+        10.67,
+        "lookingboard"
+      ],
+      [
+        10.84,
+        "lookingboard"
+      ],
+      [
+        11.0,
+        "lookingboard"
+      ],
+      [
+        11.17,
+        "lookingboard"
+      ],
+      [
+        11.34,
+        "lookingboard"
+      ],
+      [
+        11.5,
+        "lookingboard"
+      ],
+      [
+        11.67,
+        "lookingboard"
+      ],
+      [
+        11.84,
+        "lookingboard"
+      ],
+      [
+        12.0,
+        "lookingboard"
+      ],
+      [
+        12.17,
+        "lookingboard"
+      ],
+      [
+        12.34,
+        "lookingboard"
+      ],
+      [
+        12.5,
+        "lookingboard"
+      ],
+      [
+        12.67,
+        "lookingboard"
+      ],
+      [
+        12.84,
+        "lookingboard"
+      ],
+      [
+        13.0,
+        "lookingboard"
+      ],
+      [
+        13.17,
+        "lookingboard"
+      ],
+      [
+        13.34,
+        "lookingboard"
+      ],
+      [
+        13.5,
+        "lookingboard"
+      ],
+      [
+        13.67,
+        "lookingboard"
+      ],
+      [
+        13.84,
+        "lookingboard"
+      ],
+      [
+        14.0,
+        "lookingboard"
+      ],
+      [
+        14.17,
+        "lookingboard"
+      ],
+      [
+        14.34,
+        "lookingboard"
+      ],
+      [
+        14.5,
+        "lookingboard"
+      ],
+      [
+        14.67,
+        "lookingaround"
+      ],
+      [
+        14.84,
+        "lookingaround"
+      ],
+      [
+        15.01,
+        "lookingaround"
+      ],
+      [
+        15.17,
+        "lookingaround"
+      ],
+      [
+        15.34,
+        "lookingaround"
+      ],
+      [
+        15.51,
+        "lookingaround"
+      ],
+      [
+        15.67,
+        "lookingaround"
+      ],
+      [
+        15.84,
+        "lookingaround"
+      ],
+      [
+        16.01,
+        "lookingaround"
+      ],
+      [
+        16.17,
+        "lookingaround"
+      ],
+      [
+        16.34,
+        "lookingaround"
+      ],
+      [
+        16.51,
+        "lookingaround"
+      ],
+      [
+        16.67,
+        "lookingaround"
+      ],
+      [
+        16.84,
+        "lookingaround"
+      ],
+      [
+        17.01,
+        "lookingaround"
+      ],
+      [
+        17.17,
+        "lookingaround"
+      ],
+      [
+        17.34,
+        "lookingaround"
+      ],
+      [
+        17.51,
+        "lookingaround"
+      ],
+      [
+        17.67,
+        "lookingaround"
+      ],
+      [
+        17.84,
+        "lookingaround"
+      ],
+      [
+        18.01,
+        "lookingaround"
+      ],
+      [
+        18.17,
+        "lookingaround"
+      ],
+      [
+        18.34,
+        "lookingtelephone"
+      ],
+      [
+        18.51,
+        "lookingtelephone"
+      ],
+      [
+        18.67,
+        "lookingtelephone"
+      ],
+      [
+        18.84,
+        "lookingtelephone"
+      ],
+      [
+        19.01,
+        "lookingtelephone"
+      ],
+      [
+        19.17,
+        "lookingtelephone"
+      ],
+      [
+        19.34,
+        "lookingtelephone"
+      ],
+      [
+        19.51,
+        "lookingtelephone"
+      ],
+      [
+        19.67,
+        "lookingtelephone"
+      ],
+      [
+        19.84,
+        "lookingtelephone"
+      ],
+      [
+        20.01,
+        "lookingtelephone"
+      ],
+      [
+        20.17,
+        "lookingtelephone"
+      ],
+      [
+        20.34,
+        "lookingtelephone"
+      ],
+      [
+        20.51,
+        "lookingtelephone"
+      ],
+      [
+        20.67,
+        "lookingtelephone"
+      ],
+      [
+        20.84,
+        "lookingtelephone"
+      ],
+      [
+        21.01,
+        "lookingtelephone"
+      ],
+      [
+        21.17,
+        "lookingtelephone"
+      ],
+      [
+        21.34,
+        "lookingtelephone"
+      ],
+      [
+        21.51,
+        "lookingtelephone"
+      ],
+      [
+        21.67,
+        "lookingtelephone"
+      ],
+      [
+        21.84,
+        "lookingtelephone"
+      ],
+      [
+        22.01,
+        "lookingtelephone"
+      ],
+      [
+        22.17,
+        "lookingtelephone"
+      ],
+      [
+        22.34,
+        "lookingtelephone"
+      ],
+      [
+        22.51,
+        "lookingtelephone"
+      ],
+      [
+        22.67,
+        "lookingtelephone"
+      ],
+      [
+        22.84,
+        "lookingtelephone"
+      ],
+      [
+        23.01,
+        "lookingtelephone"
+      ],
+      [
+        23.17,
+        "lookingtelephone"
+      ],
+      [
+        23.34,
+        "lookingtelephone"
+      ],
+      [
+        23.51,
+        "lookingtelephone"
+      ],
+      [
+        23.67,
+        "lookingtelephone"
+      ],
+      [
+        23.84,
+        "lookingtelephone"
+      ],
+      [
+        24.01,
+        "lookingaround"
+      ],
+      [
+        24.17,
+        "lookingaround"
+      ],
+      [
+        24.34,
+        "lookingboard"
+      ],
+      [
+        24.51,
+        "lookingboard"
+      ],
+      [
+        24.67,
+        "lookingboard"
+      ],
+      [
+        24.84,
+        "lookingboard"
+      ],
+      [
+        25.01,
+        "lookingboard"
+      ],
+      [
+        25.18,
+        "lookingboard"
+      ],
+      [
+        25.34,
+        "lookingboard"
+      ],
+      [
+        25.51,
+        "lookingboard"
+      ],
+      [
+        25.68,
+        "lookingboard"
+      ],
+      [
+        25.84,
+        "lookingboard"
+      ],
+      [
+        26.01,
+        "lookingboard"
+      ],
+      [
+        26.18,
+        "lookingboard"
+      ],
+      [
+        26.34,
+        "lookingboard"
+      ],
+      [
+        26.51,
+        "lookingboard"
+      ],
+      [
+        26.68,
+        "lookingboard"
+      ],
+      [
+        26.84,
+        "lookingboard"
+      ],
+      [
+        27.01,
+        "lookingaround"
+      ],
+      [
+        27.18,
+        "lookingboard"
+      ],
+      [
+        27.34,
+        "lookingaround"
+      ],
+      [
+        27.51,
+        "lookingaround"
+      ],
+      [
+        27.68,
+        "lookingaround"
+      ],
+      [
+        27.84,
+        "lookingaround"
+      ],
+      [
+        28.01,
+        "lookingaround"
+      ],
+      [
+        28.18,
+        "lookingaround"
+      ],
+      [
+        28.34,
+        "lookingtelephone"
+      ],
+      [
+        28.51,
+        "lookingtelephone"
+      ],
+      [
+        28.68,
+        "sleeping"
+      ],
+      [
+        28.84,
+        "sleeping"
+      ]
+    ],
+    "4": [
+      [
+        0.0,
+        "lookingtelephone"
+      ],
+      [
+        0.17,
+        "lookingtelephone"
+      ],
+      [
+        0.33,
+        "lookingtelephone"
+      ],
+      [
+        0.5,
+        "lookingtelephone"
+      ],
+      [
+        0.67,
+        "lookingtelephone"
+      ],
+      [
+        0.83,
+        "lookingtelephone"
+      ],
+      [
+        1.0,
+        "lookingtelephone"
+      ],
+      [
+        1.17,
+        "lookingtelephone"
+      ],
+      [
+        1.33,
+        "lookingtelephone"
+      ],
+      [
+        1.5,
+        "lookingtelephone"
+      ],
+      [
+        1.67,
+        "lookingtelephone"
+      ],
+      [
+        1.83,
+        "lookingtelephone"
+      ],
+      [
+        2.0,
+        "lookingtelephone"
+      ],
+      [
+        2.17,
+        "lookingtelephone"
+      ],
+      [
+        2.33,
+        "lookingtelephone"
+      ],
+      [
+        2.5,
+        "lookingtelephone"
+      ],
+      [
+        2.67,
+        "lookingtelephone"
+      ],
+      [
+        2.83,
+        "lookingtelephone"
+      ],
+      [
+        3.0,
+        "lookingtelephone"
+      ],
+      [
+        3.17,
+        "lookingtelephone"
+      ],
+      [
+        3.33,
+        "lookingtelephone"
+      ],
+      [
+        3.5,
+        "lookingtelephone"
+      ],
+      [
+        3.67,
+        "lookingtelephone"
+      ],
+      [
+        3.83,
+        "lookingtelephone"
+      ],
+      [
+        4.0,
+        "lookingtelephone"
+      ],
+      [
+        4.17,
+        "lookingtelephone"
+      ],
+      [
+        4.33,
+        "lookingtelephone"
+      ],
+      [
+        4.5,
+        "lookingtelephone"
+      ],
+      [
+        4.67,
+        "lookingtelephone"
+      ],
+      [
+        4.83,
+        "lookingtelephone"
+      ],
+      [
+        5.0,
+        "lookingtelephone"
+      ],
+      [
+        5.17,
+        "lookingtelephone"
+      ],
+      [
+        5.34,
+        "lookingtelephone"
+      ],
+      [
+        5.5,
+        "lookingtelephone"
+      ],
+      [
+        5.67,
+        "lookingtelephone"
+      ],
+      [
+        5.84,
+        "lookingtelephone"
+      ],
+      [
+        6.0,
+        "lookingtelephone"
+      ],
+      [
+        6.17,
+        "lookingtelephone"
+      ],
+      [
+        6.34,
+        "lookingtelephone"
+      ],
+      [
+        6.5,
+        "lookingtelephone"
+      ],
+      [
+        6.67,
+        "lookingtelephone"
+      ],
+      [
+        6.84,
+        "lookingtelephone"
+      ],
+      [
+        7.0,
+        "lookingtelephone"
+      ],
+      [
+        7.17,
+        "lookingtelephone"
+      ],
+      [
+        7.34,
+        "lookingtelephone"
+      ],
+      [
+        7.5,
+        "lookingtelephone"
+      ],
+      [
+        7.67,
+        "lookingtelephone"
+      ],
+      [
+        7.84,
+        "lookingtelephone"
+      ],
+      [
+        8.0,
+        "lookingtelephone"
+      ],
+      [
+        8.17,
+        "lookingtelephone"
+      ],
+      [
+        8.34,
+        "lookingtelephone"
+      ],
+      [
+        8.5,
+        "lookingtelephone"
+      ],
+      [
+        8.67,
+        "lookingtelephone"
+      ],
+      [
+        8.84,
+        "lookingtelephone"
+      ],
+      [
+        9.0,
+        "lookingtelephone"
+      ],
+      [
+        9.17,
+        "lookingtelephone"
+      ],
+      [
+        9.34,
+        "lookingtelephone"
+      ],
+      [
+        9.5,
+        "lookingtelephone"
+      ],
+      [
+        9.67,
+        "lookingtelephone"
+      ],
+      [
+        9.84,
+        "lookingtelephone"
+      ],
+      [
+        10.0,
+        "lookingtelephone"
+      ],
+      [
+        10.17,
+        "lookingtelephone"
+      ],
+      [
+        10.34,
+        "lookingtelephone"
+      ],
+      [
+        10.5,
+        "lookingtelephone"
+      ],
+      [
+        10.67,
+        "lookingtelephone"
+      ],
+      [
+        10.84,
+        "lookingtelephone"
+      ],
+      [
+        11.0,
+        "lookingtelephone"
+      ],
+      [
+        11.17,
+        "lookingtelephone"
+      ],
+      [
+        11.34,
+        "lookingtelephone"
+      ],
+      [
+        11.5,
+        "lookingtelephone"
+      ],
+      [
+        11.67,
+        "lookingtelephone"
+      ],
+      [
+        11.84,
+        "lookingtelephone"
+      ],
+      [
+        12.0,
+        "lookingtelephone"
+      ],
+      [
+        12.17,
+        "lookingtelephone"
+      ],
+      [
+        12.34,
+        "lookingtelephone"
+      ],
+      [
+        12.5,
+        "lookingtelephone"
+      ],
+      [
+        12.67,
+        "lookingtelephone"
+      ],
+      [
+        12.84,
+        "sleeping"
+      ],
+      [
+        13.0,
+        "sleeping"
+      ],
+      [
+        13.17,
+        "sleeping"
+      ],
+      [
+        13.34,
+        "sleeping"
+      ],
+      [
+        13.5,
+        "sleeping"
+      ],
+      [
+        13.67,
+        "sleeping"
+      ],
+      [
+        13.84,
+        "sleeping"
+      ],
+      [
+        14.0,
+        "sleeping"
+      ],
+      [
+        14.17,
+        "sleeping"
+      ],
+      [
+        14.34,
+        "sleeping"
+      ],
+      [
+        14.5,
+        "sleeping"
+      ],
+      [
+        14.67,
+        "sleeping"
+      ],
+      [
+        14.84,
+        "sleeping"
+      ],
+      [
+        15.01,
+        "sleeping"
+      ],
+      [
+        15.17,
+        "sleeping"
+      ],
+      [
+        15.34,
+        "sleeping"
+      ],
+      [
+        15.51,
+        "sleeping"
+      ],
+      [
+        15.67,
+        "sleeping"
+      ],
+      [
+        15.84,
+        "sleeping"
+      ],
+      [
+        16.01,
+        "sleeping"
+      ],
+      [
+        16.17,
+        "sleeping"
+      ],
+      [
+        16.34,
+        "sleeping"
+      ],
+      [
+        16.51,
+        "sleeping"
+      ],
+      [
+        16.67,
+        "sleeping"
+      ],
+      [
+        16.84,
+        "sleeping"
+      ],
+      [
+        17.01,
+        "sleeping"
+      ],
+      [
+        17.17,
+        "sleeping"
+      ],
+      [
+        17.34,
+        "sleeping"
+      ],
+      [
+        17.51,
+        "sleeping"
+      ],
+      [
+        17.67,
+        "sleeping"
+      ],
+      [
+        17.84,
+        "sleeping"
+      ],
+      [
+        18.01,
+        "sleeping"
+      ],
+      [
+        18.17,
+        "sleeping"
+      ],
+      [
+        18.34,
+        "sleeping"
+      ],
+      [
+        18.51,
+        "sleeping"
+      ],
+      [
+        18.67,
+        "sleeping"
+      ],
+      [
+        18.84,
+        "sleeping"
+      ],
+      [
+        19.01,
+        "sleeping"
+      ],
+      [
+        19.17,
+        "sleeping"
+      ],
+      [
+        19.34,
+        "sleeping"
+      ],
+      [
+        19.51,
+        "sleeping"
+      ],
+      [
+        19.67,
+        "sleeping"
+      ],
+      [
+        19.84,
+        "sleeping"
+      ],
+      [
+        20.01,
+        "sleeping"
+      ],
+      [
+        20.17,
+        "sleeping"
+      ],
+      [
+        20.34,
+        "sleeping"
+      ],
+      [
+        20.51,
+        "sleeping"
+      ],
+      [
+        20.67,
+        "sleeping"
+      ],
+      [
+        20.84,
+        "sleeping"
+      ],
+      [
+        21.01,
+        "sleeping"
+      ],
+      [
+        21.17,
+        "sleeping"
+      ],
+      [
+        21.34,
+        "sleeping"
+      ],
+      [
+        21.51,
+        "sleeping"
+      ],
+      [
+        21.67,
+        "sleeping"
+      ],
+      [
+        21.84,
+        "sleeping"
+      ],
+      [
+        22.01,
+        "sleeping"
+      ],
+      [
+        22.17,
+        "sleeping"
+      ],
+      [
+        22.34,
+        "sleeping"
+      ],
+      [
+        22.51,
+        "sleeping"
+      ],
+      [
+        22.67,
+        "sleeping"
+      ],
+      [
+        22.84,
+        "sleeping"
+      ],
+      [
+        23.01,
+        "sleeping"
+      ],
+      [
+        23.17,
+        "lookingtelephone"
+      ],
+      [
+        23.34,
+        "lookingtelephone"
+      ],
+      [
+        23.51,
+        "lookingaround"
+      ],
+      [
+        23.67,
+        "lookingaround"
+      ],
+      [
+        23.84,
+        "lookingaround"
+      ],
+      [
+        24.01,
+        "lookingaround"
+      ],
+      [
+        24.17,
+        "lookingaround"
+      ],
+      [
+        24.34,
+        "lookingaround"
+      ],
+      [
+        24.51,
+        "lookingaround"
+      ],
+      [
+        24.67,
+        "lookingaround"
+      ],
+      [
+        24.84,
+        "lookingboard"
+      ],
+      [
+        25.01,
+        "lookingboard"
+      ],
+      [
+        25.18,
+        "lookingboard"
+      ],
+      [
+        25.34,
+        "lookingaround"
+      ],
+      [
+        25.51,
+        "lookingaround"
+      ],
+      [
+        25.68,
+        "lookingaround"
+      ],
+      [
+        25.84,
+        "lookingaround"
+      ],
+      [
+        26.01,
+        "lookingaround"
+      ],
+      [
+        26.18,
+        "lookingaround"
+      ],
+      [
+        26.34,
+        "lookingaround"
+      ],
+      [
+        26.51,
+        "lookingaround"
+      ],
+      [
+        26.68,
+        "lookingaround"
+      ],
+      [
+        26.84,
+        "lookingtelephone"
+      ],
+      [
+        27.01,
+        "lookingtelephone"
+      ],
+      [
+        27.18,
+        "lookingtelephone"
+      ],
+      [
+        27.34,
+        "lookingtelephone"
+      ],
+      [
+        27.51,
+        "lookingtelephone"
+      ],
+      [
+        27.68,
+        "lookingtelephone"
+      ],
+      [
+        27.84,
+        "lookingtelephone"
+      ],
+      [
+        28.01,
+        "lookingtelephone"
+      ],
+      [
+        28.18,
+        "lookingtelephone"
+      ],
+      [
+        28.34,
+        "lookingtelephone"
+      ],
+      [
+        28.51,
+        "lookingtelephone"
+      ],
+      [
+        28.68,
+        "lookingtelephone"
+      ],
+      [
+        28.84,
+        "lookingtelephone"
+      ]
+    ],
+    "5": [
+      [
+        0.0,
+        "lookingtelephone"
+      ],
+      [
+        0.17,
+        "lookingtelephone"
+      ],
+      [
+        0.33,
+        "lookingtelephone"
+      ],
+      [
+        0.5,
+        "lookingtelephone"
+      ],
+      [
+        0.67,
+        "lookingtelephone"
+      ],
+      [
+        0.83,
+        "lookingtelephone"
+      ],
+      [
+        1.0,
+        "lookingtelephone"
+      ],
+      [
+        1.17,
+        "lookingtelephone"
+      ],
+      [
+        1.33,
+        "lookingtelephone"
+      ],
+      [
+        1.5,
+        "lookingtelephone"
+      ],
+      [
+        1.67,
+        "lookingtelephone"
+      ],
+      [
+        1.83,
+        "lookingtelephone"
+      ],
+      [
+        2.0,
+        "lookingtelephone"
+      ],
+      [
+        2.17,
+        "lookingtelephone"
+      ],
+      [
+        2.33,
+        "lookingtelephone"
+      ],
+      [
+        2.5,
+        "lookingtelephone"
+      ],
+      [
+        2.67,
+        "lookingtelephone"
+      ],
+      [
+        2.83,
+        "lookingtelephone"
+      ],
+      [
+        3.0,
+        "lookingtelephone"
+      ],
+      [
+        3.17,
+        "lookingtelephone"
+      ],
+      [
+        3.33,
+        "lookingtelephone"
+      ],
+      [
+        3.5,
+        "lookingtelephone"
+      ],
+      [
+        3.67,
+        "lookingtelephone"
+      ],
+      [
+        3.83,
+        "lookingtelephone"
+      ],
+      [
+        4.0,
+        "lookingtelephone"
+      ],
+      [
+        4.17,
+        "lookingtelephone"
+      ],
+      [
+        4.33,
+        "lookingtelephone"
+      ],
+      [
+        4.5,
+        "lookingtelephone"
+      ],
+      [
+        4.67,
+        "lookingtelephone"
+      ],
+      [
+        4.83,
+        "lookingtelephone"
+      ],
+      [
+        5.0,
+        "lookingtelephone"
+      ],
+      [
+        5.17,
+        "lookingtelephone"
+      ],
+      [
+        5.34,
+        "lookingtelephone"
+      ],
+      [
+        5.5,
+        "lookingtelephone"
+      ],
+      [
+        5.67,
+        "lookingtelephone"
+      ],
+      [
+        5.84,
+        "lookingtelephone"
+      ],
+      [
+        6.0,
+        "lookingtelephone"
+      ],
+      [
+        6.17,
+        "lookingtelephone"
+      ],
+      [
+        6.34,
+        "lookingtelephone"
+      ],
+      [
+        6.5,
+        "lookingtelephone"
+      ],
+      [
+        6.67,
+        "lookingtelephone"
+      ],
+      [
+        6.84,
+        "lookingtelephone"
+      ],
+      [
+        7.0,
+        "lookingtelephone"
+      ],
+      [
+        7.17,
+        "lookingtelephone"
+      ],
+      [
+        7.34,
+        "lookingtelephone"
+      ],
+      [
+        7.5,
+        "lookingtelephone"
+      ],
+      [
+        7.67,
+        "lookingtelephone"
+      ],
+      [
+        7.84,
+        "lookingtelephone"
+      ],
+      [
+        8.0,
+        "lookingtelephone"
+      ],
+      [
+        8.17,
+        "lookingtelephone"
+      ],
+      [
+        8.34,
+        "lookingtelephone"
+      ],
+      [
+        8.5,
+        "lookingtelephone"
+      ],
+      [
+        8.67,
+        "lookingtelephone"
+      ],
+      [
+        8.84,
+        "lookingtelephone"
+      ],
+      [
+        9.0,
+        "lookingtelephone"
+      ],
+      [
+        9.17,
+        "lookingtelephone"
+      ],
+      [
+        9.34,
+        "lookingtelephone"
+      ],
+      [
+        9.5,
+        "lookingtelephone"
+      ],
+      [
+        9.67,
+        "lookingtelephone"
+      ],
+      [
+        9.84,
+        "lookingtelephone"
+      ],
+      [
+        10.0,
+        "lookingtelephone"
+      ],
+      [
+        10.17,
+        "lookingtelephone"
+      ],
+      [
+        10.34,
+        "lookingtelephone"
+      ],
+      [
+        10.5,
+        "lookingtelephone"
+      ],
+      [
+        10.67,
+        "lookingtelephone"
+      ],
+      [
+        10.84,
+        "lookingtelephone"
+      ],
+      [
+        11.0,
+        "lookingtelephone"
+      ],
+      [
+        11.17,
+        "lookingtelephone"
+      ],
+      [
+        11.34,
+        "lookingtelephone"
+      ],
+      [
+        11.5,
+        "lookingtelephone"
+      ],
+      [
+        11.67,
+        "lookingtelephone"
+      ],
+      [
+        11.84,
+        "lookingtelephone"
+      ],
+      [
+        12.0,
+        "lookingtelephone"
+      ],
+      [
+        12.17,
+        "lookingtelephone"
+      ],
+      [
+        12.34,
+        "lookingtelephone"
+      ],
+      [
+        12.5,
+        "lookingtelephone"
+      ],
+      [
+        12.67,
+        "lookingtelephone"
+      ],
+      [
+        12.84,
+        "lookingtelephone"
+      ],
+      [
+        13.0,
+        "lookingtelephone"
+      ],
+      [
+        13.17,
+        "lookingtelephone"
+      ],
+      [
+        13.34,
+        "lookingtelephone"
+      ],
+      [
+        13.5,
+        "lookingtelephone"
+      ],
+      [
+        13.67,
+        "lookingtelephone"
+      ],
+      [
+        13.84,
+        "lookingtelephone"
+      ],
+      [
+        14.0,
+        "lookingtelephone"
+      ],
+      [
+        14.17,
+        "lookingtelephone"
+      ],
+      [
+        14.34,
+        "lookingtelephone"
+      ],
+      [
+        14.5,
+        "lookingtelephone"
+      ],
+      [
+        14.67,
+        "lookingtelephone"
+      ],
+      [
+        14.84,
+        "lookingtelephone"
+      ],
+      [
+        15.01,
+        "lookingtelephone"
+      ],
+      [
+        15.17,
+        "lookingtelephone"
+      ],
+      [
+        15.34,
+        "lookingtelephone"
+      ],
+      [
+        15.51,
+        "lookingtelephone"
+      ],
+      [
+        15.67,
+        "lookingtelephone"
+      ],
+      [
+        15.84,
+        "lookingtelephone"
+      ],
+      [
+        16.01,
+        "lookingtelephone"
+      ],
+      [
+        16.17,
+        "lookingtelephone"
+      ],
+      [
+        16.34,
+        "lookingtelephone"
+      ],
+      [
+        16.51,
+        "lookingtelephone"
+      ],
+      [
+        16.67,
+        "lookingtelephone"
+      ],
+      [
+        16.84,
+        "lookingtelephone"
+      ],
+      [
+        17.01,
+        "lookingtelephone"
+      ],
+      [
+        17.17,
+        "lookingtelephone"
+      ],
+      [
+        17.34,
+        "lookingaround"
+      ],
+      [
+        17.51,
+        "lookingtelephone"
+      ],
+      [
+        17.67,
+        "lookingtelephone"
+      ],
+      [
+        17.84,
+        "lookingaround"
+      ],
+      [
+        18.17,
+        "lookingaround"
+      ],
+      [
+        19.01,
+        "lookingtelephone"
+      ],
+      [
+        19.17,
+        "lookingtelephone"
+      ],
+      [
+        19.34,
+        "lookingtelephone"
+      ],
+      [
+        19.51,
+        "lookingtelephone"
+      ],
+      [
+        19.67,
+        "lookingtelephone"
+      ],
+      [
+        19.84,
+        "lookingtelephone"
+      ],
+      [
+        20.01,
+        "lookingtelephone"
+      ],
+      [
+        20.17,
+        "lookingtelephone"
+      ],
+      [
+        20.34,
+        "lookingtelephone"
+      ],
+      [
+        20.84,
+        "lookingtelephone"
+      ],
+      [
+        21.01,
+        "lookingtelephone"
+      ],
+      [
+        21.17,
+        "lookingtelephone"
+      ],
+      [
+        21.34,
+        "lookingtelephone"
+      ],
+      [
+        21.51,
+        "lookingtelephone"
+      ],
+      [
+        21.84,
+        "lookingtelephone"
+      ],
+      [
+        22.01,
+        "lookingtelephone"
+      ],
+      [
+        22.17,
+        "lookingtelephone"
+      ],
+      [
+        22.34,
+        "lookingtelephone"
+      ],
+      [
+        22.51,
+        "lookingtelephone"
+      ],
+      [
+        22.67,
+        "lookingtelephone"
+      ],
+      [
+        22.84,
+        "lookingtelephone"
+      ],
+      [
+        23.01,
+        "lookingtelephone"
+      ],
+      [
+        23.34,
+        "lookingtelephone"
+      ],
+      [
+        23.51,
+        "lookingaround"
+      ],
+      [
+        23.67,
+        "lookingaround"
+      ],
+      [
+        23.84,
+        "lookingaround"
+      ],
+      [
+        24.01,
+        "lookingaround"
+      ],
+      [
+        24.17,
+        "lookingaround"
+      ],
+      [
+        24.34,
+        "lookingaround"
+      ],
+      [
+        24.51,
+        "lookingaround"
+      ],
+      [
+        24.67,
+        "lookingaround"
+      ],
+      [
+        24.84,
+        "lookingaround"
+      ],
+      [
+        25.01,
+        "lookingaround"
+      ],
+      [
+        25.18,
+        "lookingaround"
+      ],
+      [
+        25.34,
+        "lookingaround"
+      ],
+      [
+        25.51,
+        "lookingaround"
+      ],
+      [
+        25.84,
+        "lookingaround"
+      ],
+      [
+        26.18,
+        "lookingaround"
+      ],
+      [
+        26.34,
+        "lookingaround"
+      ],
+      [
+        26.51,
+        "lookingaround"
+      ],
+      [
+        26.68,
+        "lookingaround"
+      ],
+      [
+        26.84,
+        "lookingaround"
+      ],
+      [
+        27.01,
+        "lookingaround"
+      ],
+      [
+        27.18,
+        "lookingaround"
+      ],
+      [
+        27.34,
+        "lookingaround"
+      ],
+      [
+        27.51,
+        "lookingaround"
+      ],
+      [
+        27.68,
+        "lookingaround"
+      ],
+      [
+        27.84,
+        "lookingaround"
+      ],
+      [
+        28.01,
+        "lookingaround"
+      ],
+      [
+        28.18,
+        "lookingaround"
+      ],
+      [
+        28.34,
+        "lookingaround"
+      ],
+      [
+        28.51,
+        "lookingaround"
+      ]
+    ],
+    "6": [
+      [
+        0.0,
+        "lookingtelephone"
+      ],
+      [
+        0.17,
+        "lookingtelephone"
+      ],
+      [
+        0.33,
+        "lookingtelephone"
+      ],
+      [
+        0.5,
+        "lookingtelephone"
+      ],
+      [
+        0.67,
+        "lookingtelephone"
+      ],
+      [
+        0.83,
+        "lookingtelephone"
+      ],
+      [
+        1.0,
+        "lookingtelephone"
+      ],
+      [
+        1.17,
+        "lookingtelephone"
+      ],
+      [
+        1.33,
+        "lookingtelephone"
+      ],
+      [
+        1.5,
+        "lookingtelephone"
+      ],
+      [
+        1.67,
+        "lookingtelephone"
+      ],
+      [
+        1.83,
+        "lookingtelephone"
+      ],
+      [
+        2.0,
+        "lookingtelephone"
+      ],
+      [
+        2.17,
+        "lookingtelephone"
+      ],
+      [
+        2.33,
+        "lookingtelephone"
+      ],
+      [
+        2.5,
+        "lookingtelephone"
+      ],
+      [
+        2.67,
+        "lookingtelephone"
+      ],
+      [
+        2.83,
+        "lookingtelephone"
+      ],
+      [
+        3.0,
+        "lookingtelephone"
+      ],
+      [
+        3.17,
+        "lookingtelephone"
+      ],
+      [
+        3.33,
+        "lookingtelephone"
+      ],
+      [
+        3.5,
+        "lookingtelephone"
+      ],
+      [
+        3.67,
+        "lookingtelephone"
+      ],
+      [
+        3.83,
+        "lookingtelephone"
+      ],
+      [
+        4.0,
+        "lookingtelephone"
+      ],
+      [
+        4.17,
+        "lookingtelephone"
+      ],
+      [
+        4.33,
+        "lookingtelephone"
+      ],
+      [
+        4.5,
+        "lookingtelephone"
+      ],
+      [
+        4.67,
+        "lookingtelephone"
+      ],
+      [
+        4.83,
+        "lookingtelephone"
+      ],
+      [
+        5.0,
+        "lookingtelephone"
+      ],
+      [
+        5.17,
+        "lookingtelephone"
+      ],
+      [
+        5.34,
+        "lookingtelephone"
+      ],
+      [
+        5.5,
+        "lookingtelephone"
+      ],
+      [
+        5.67,
+        "lookingtelephone"
+      ],
+      [
+        5.84,
+        "lookingtelephone"
+      ],
+      [
+        6.0,
+        "lookingtelephone"
+      ],
+      [
+        6.17,
+        "lookingtelephone"
+      ],
+      [
+        6.34,
+        "lookingtelephone"
+      ],
+      [
+        6.5,
+        "lookingtelephone"
+      ],
+      [
+        6.67,
+        "lookingtelephone"
+      ],
+      [
+        6.84,
+        "lookingtelephone"
+      ],
+      [
+        7.0,
+        "lookingtelephone"
+      ],
+      [
+        7.17,
+        "lookingtelephone"
+      ],
+      [
+        7.34,
+        "lookingtelephone"
+      ],
+      [
+        7.5,
+        "lookingtelephone"
+      ],
+      [
+        7.67,
+        "lookingtelephone"
+      ],
+      [
+        7.84,
+        "lookingtelephone"
+      ],
+      [
+        8.0,
+        "lookingtelephone"
+      ],
+      [
+        8.17,
+        "lookingtelephone"
+      ],
+      [
+        8.34,
+        "lookingtelephone"
+      ],
+      [
+        8.5,
+        "lookingtelephone"
+      ],
+      [
+        8.67,
+        "lookingtelephone"
+      ],
+      [
+        8.84,
+        "lookingtelephone"
+      ],
+      [
+        9.0,
+        "lookingtelephone"
+      ],
+      [
+        9.17,
+        "lookingtelephone"
+      ],
+      [
+        9.34,
+        "lookingtelephone"
+      ],
+      [
+        9.5,
+        "lookingtelephone"
+      ],
+      [
+        9.67,
+        "lookingtelephone"
+      ],
+      [
+        9.84,
+        "lookingtelephone"
+      ],
+      [
+        10.0,
+        "lookingtelephone"
+      ],
+      [
+        10.17,
+        "lookingtelephone"
+      ],
+      [
+        10.34,
+        "lookingtelephone"
+      ],
+      [
+        10.5,
+        "lookingtelephone"
+      ],
+      [
+        10.67,
+        "lookingtelephone"
+      ],
+      [
+        10.84,
+        "lookingtelephone"
+      ],
+      [
+        11.0,
+        "lookingtelephone"
+      ],
+      [
+        11.17,
+        "lookingtelephone"
+      ],
+      [
+        11.34,
+        "lookingtelephone"
+      ],
+      [
+        11.5,
+        "lookingtelephone"
+      ],
+      [
+        11.67,
+        "lookingtelephone"
+      ],
+      [
+        11.84,
+        "lookingtelephone"
+      ],
+      [
+        12.0,
+        "lookingtelephone"
+      ],
+      [
+        12.17,
+        "lookingtelephone"
+      ],
+      [
+        12.34,
+        "lookingtelephone"
+      ],
+      [
+        12.5,
+        "lookingtelephone"
+      ],
+      [
+        12.67,
+        "lookingtelephone"
+      ],
+      [
+        12.84,
+        "lookingtelephone"
+      ],
+      [
+        13.0,
+        "lookingtelephone"
+      ],
+      [
+        13.17,
+        "lookingtelephone"
+      ],
+      [
+        13.34,
+        "lookingtelephone"
+      ],
+      [
+        13.5,
+        "lookingtelephone"
+      ],
+      [
+        13.67,
+        "lookingtelephone"
+      ],
+      [
+        13.84,
+        "lookingtelephone"
+      ],
+      [
+        14.0,
+        "lookingtelephone"
+      ],
+      [
+        14.17,
+        "lookingtelephone"
+      ],
+      [
+        14.34,
+        "lookingtelephone"
+      ],
+      [
+        14.5,
+        "lookingtelephone"
+      ],
+      [
+        14.67,
+        "lookingtelephone"
+      ],
+      [
+        14.84,
+        "lookingtelephone"
+      ],
+      [
+        15.01,
+        "lookingtelephone"
+      ],
+      [
+        15.17,
+        "lookingtelephone"
+      ],
+      [
+        15.34,
+        "lookingtelephone"
+      ],
+      [
+        15.51,
+        "lookingtelephone"
+      ],
+      [
+        15.67,
+        "lookingtelephone"
+      ],
+      [
+        15.84,
+        "lookingtelephone"
+      ],
+      [
+        16.01,
+        "lookingtelephone"
+      ],
+      [
+        16.17,
+        "lookingtelephone"
+      ],
+      [
+        16.34,
+        "lookingtelephone"
+      ],
+      [
+        16.51,
+        "lookingtelephone"
+      ],
+      [
+        17.84,
+        "lookingtelephone"
+      ],
+      [
+        18.01,
+        "lookingtelephone"
+      ],
+      [
+        18.17,
+        "lookingtelephone"
+      ],
+      [
+        18.34,
+        "lookingtelephone"
+      ],
+      [
+        18.51,
+        "lookingtelephone"
+      ],
+      [
+        18.67,
+        "lookingtelephone"
+      ],
+      [
+        18.84,
+        "lookingtelephone"
+      ],
+      [
+        19.01,
+        "lookingtelephone"
+      ],
+      [
+        19.17,
+        "lookingtelephone"
+      ],
+      [
+        19.34,
+        "lookingtelephone"
+      ],
+      [
+        19.51,
+        "lookingtelephone"
+      ],
+      [
+        19.67,
+        "lookingtelephone"
+      ],
+      [
+        19.84,
+        "lookingtelephone"
+      ],
+      [
+        20.01,
+        "lookingtelephone"
+      ],
+      [
+        20.17,
+        "lookingtelephone"
+      ],
+      [
+        20.34,
+        "lookingtelephone"
+      ],
+      [
+        20.51,
+        "lookingtelephone"
+      ],
+      [
+        20.67,
+        "lookingtelephone"
+      ],
+      [
+        20.84,
+        "lookingtelephone"
+      ],
+      [
+        21.01,
+        "lookingtelephone"
+      ],
+      [
+        21.17,
+        "lookingtelephone"
+      ],
+      [
+        21.34,
+        "lookingtelephone"
+      ],
+      [
+        21.51,
+        "lookingtelephone"
+      ],
+      [
+        21.67,
+        "lookingtelephone"
+      ],
+      [
+        21.84,
+        "lookingtelephone"
+      ],
+      [
+        22.01,
+        "lookingtelephone"
+      ],
+      [
+        22.17,
+        "lookingtelephone"
+      ],
+      [
+        22.34,
+        "lookingtelephone"
+      ],
+      [
+        22.51,
+        "lookingtelephone"
+      ],
+      [
+        22.67,
+        "lookingtelephone"
+      ],
+      [
+        22.84,
+        "lookingtelephone"
+      ],
+      [
+        23.01,
+        "lookingtelephone"
+      ],
+      [
+        23.17,
+        "lookingtelephone"
+      ],
+      [
+        23.34,
+        "lookingtelephone"
+      ],
+      [
+        23.51,
+        "lookingtelephone"
+      ],
+      [
+        23.67,
+        "lookingtelephone"
+      ],
+      [
+        23.84,
+        "lookingtelephone"
+      ],
+      [
+        24.01,
+        "lookingtelephone"
+      ],
+      [
+        24.17,
+        "lookingtelephone"
+      ],
+      [
+        25.68,
+        "lookingtelephone"
+      ],
+      [
+        25.84,
+        "lookingtelephone"
+      ],
+      [
+        26.01,
+        "lookingtelephone"
+      ],
+      [
+        26.18,
+        "lookingtelephone"
+      ],
+      [
+        26.34,
+        "lookingtelephone"
+      ],
+      [
+        26.51,
+        "lookingtelephone"
+      ],
+      [
+        26.68,
+        "lookingtelephone"
+      ],
+      [
+        26.84,
+        "lookingtelephone"
+      ],
+      [
+        27.01,
+        "lookingtelephone"
+      ],
+      [
+        27.18,
+        "lookingtelephone"
+      ],
+      [
+        27.34,
+        "lookingtelephone"
+      ],
+      [
+        27.51,
+        "lookingtelephone"
+      ],
+      [
+        27.68,
+        "lookingtelephone"
+      ],
+      [
+        27.84,
+        "lookingtelephone"
+      ],
+      [
+        28.01,
+        "lookingtelephone"
+      ],
+      [
+        28.18,
+        "lookingtelephone"
+      ],
+      [
+        28.34,
+        "lookingtelephone"
+      ],
+      [
+        28.51,
+        "lookingtelephone"
+      ],
+      [
+        28.68,
+        "lookingtelephone"
+      ],
+      [
+        28.84,
+        "lookingtelephone"
+      ]
+    ],
+    "7": [
+      [
+        0.0,
+        "lookingboard"
+      ],
+      [
+        0.17,
+        "lookingboard"
+      ],
+      [
+        0.33,
+        "lookingboard"
+      ],
+      [
+        0.5,
+        "lookingboard"
+      ],
+      [
+        0.67,
+        "lookingboard"
+      ],
+      [
+        0.83,
+        "lookingboard"
+      ],
+      [
+        1.0,
+        "lookingboard"
+      ],
+      [
+        1.17,
+        "lookingboard"
+      ],
+      [
+        1.5,
+        "lookingboard"
+      ],
+      [
+        1.67,
+        "reading"
+      ],
+      [
+        2.0,
+        "reading"
+      ],
+      [
+        2.17,
+        "reading"
+      ],
+      [
+        2.33,
+        "reading"
+      ],
+      [
+        2.5,
+        "reading"
+      ],
+      [
+        2.67,
+        "reading"
+      ],
+      [
+        2.83,
+        "reading"
+      ],
+      [
+        3.0,
+        "reading"
+      ],
+      [
+        3.17,
+        "reading"
+      ],
+      [
+        3.33,
+        "reading"
+      ],
+      [
+        3.5,
+        "reading"
+      ],
+      [
+        3.67,
+        "reading"
+      ],
+      [
+        3.83,
+        "reading"
+      ],
+      [
+        4.0,
+        "reading"
+      ],
+      [
+        4.17,
+        "reading"
+      ],
+      [
+        4.33,
+        "reading"
+      ],
+      [
+        4.5,
+        "reading"
+      ],
+      [
+        4.67,
+        "reading"
+      ],
+      [
+        4.83,
+        "reading"
+      ],
+      [
+        5.0,
+        "reading"
+      ],
+      [
+        5.17,
+        "reading"
+      ],
+      [
+        5.34,
+        "reading"
+      ],
+      [
+        5.5,
+        "reading"
+      ],
+      [
+        5.67,
+        "reading"
+      ],
+      [
+        5.84,
+        "reading"
+      ],
+      [
+        6.0,
+        "reading"
+      ],
+      [
+        6.17,
+        "reading"
+      ],
+      [
+        6.34,
+        "reading"
+      ],
+      [
+        6.5,
+        "reading"
+      ],
+      [
+        6.67,
+        "reading"
+      ],
+      [
+        6.84,
+        "reading"
+      ],
+      [
+        7.0,
+        "reading"
+      ],
+      [
+        7.17,
+        "reading"
+      ],
+      [
+        7.34,
+        "lookingtelephone"
+      ],
+      [
+        7.5,
+        "lookingtelephone"
+      ],
+      [
+        7.67,
+        "lookingtelephone"
+      ],
+      [
+        7.84,
+        "lookingtelephone"
+      ],
+      [
+        8.0,
+        "lookingtelephone"
+      ],
+      [
+        8.17,
+        "lookingtelephone"
+      ],
+      [
+        8.34,
+        "lookingtelephone"
+      ],
+      [
+        8.5,
+        "lookingtelephone"
+      ],
+      [
+        8.67,
+        "lookingtelephone"
+      ],
+      [
+        8.84,
+        "lookingtelephone"
+      ],
+      [
+        9.0,
+        "lookingtelephone"
+      ],
+      [
+        9.17,
+        "lookingtelephone"
+      ],
+      [
+        9.34,
+        "lookingtelephone"
+      ],
+      [
+        9.5,
+        "lookingtelephone"
+      ],
+      [
+        9.67,
+        "lookingtelephone"
+      ],
+      [
+        9.84,
+        "lookingtelephone"
+      ],
+      [
+        10.0,
+        "lookingtelephone"
+      ],
+      [
+        10.17,
+        "lookingtelephone"
+      ],
+      [
+        10.34,
+        "lookingtelephone"
+      ],
+      [
+        10.5,
+        "lookingtelephone"
+      ],
+      [
+        10.67,
+        "lookingtelephone"
+      ],
+      [
+        10.84,
+        "lookingtelephone"
+      ],
+      [
+        11.0,
+        "lookingtelephone"
+      ],
+      [
+        11.17,
+        "lookingtelephone"
+      ],
+      [
+        11.34,
+        "lookingtelephone"
+      ],
+      [
+        11.5,
+        "lookingtelephone"
+      ],
+      [
+        11.67,
+        "lookingtelephone"
+      ],
+      [
+        11.84,
+        "lookingtelephone"
+      ],
+      [
+        12.0,
+        "lookingtelephone"
+      ],
+      [
+        12.17,
+        "lookingtelephone"
+      ],
+      [
+        12.34,
+        "lookingtelephone"
+      ],
+      [
+        12.5,
+        "lookingtelephone"
+      ],
+      [
+        12.67,
+        "lookingtelephone"
+      ],
+      [
+        12.84,
+        "lookingtelephone"
+      ],
+      [
+        13.0,
+        "lookingtelephone"
+      ],
+      [
+        13.17,
+        "lookingtelephone"
+      ],
+      [
+        13.34,
+        "lookingtelephone"
+      ],
+      [
+        13.5,
+        "lookingtelephone"
+      ],
+      [
+        13.67,
+        "lookingtelephone"
+      ],
+      [
+        13.84,
+        "lookingtelephone"
+      ],
+      [
+        14.0,
+        "lookingtelephone"
+      ],
+      [
+        14.17,
+        "lookingtelephone"
+      ],
+      [
+        14.34,
+        "lookingtelephone"
+      ],
+      [
+        14.5,
+        "lookingtelephone"
+      ],
+      [
+        14.67,
+        "lookingtelephone"
+      ],
+      [
+        14.84,
+        "lookingtelephone"
+      ],
+      [
+        15.01,
+        "lookingtelephone"
+      ],
+      [
+        15.17,
+        "lookingtelephone"
+      ],
+      [
+        15.34,
+        "lookingtelephone"
+      ],
+      [
+        15.51,
+        "lookingtelephone"
+      ],
+      [
+        15.67,
+        "lookingtelephone"
+      ],
+      [
+        15.84,
+        "lookingtelephone"
+      ],
+      [
+        16.01,
+        "lookingtelephone"
+      ],
+      [
+        16.17,
+        "lookingtelephone"
+      ],
+      [
+        16.34,
+        "lookingtelephone"
+      ],
+      [
+        16.51,
+        "lookingtelephone"
+      ],
+      [
+        16.67,
+        "lookingtelephone"
+      ],
+      [
+        16.84,
+        "lookingtelephone"
+      ],
+      [
+        17.01,
+        "lookingtelephone"
+      ],
+      [
+        17.17,
+        "lookingtelephone"
+      ],
+      [
+        17.34,
+        "lookingtelephone"
+      ],
+      [
+        17.51,
+        "lookingtelephone"
+      ],
+      [
+        17.67,
+        "lookingtelephone"
+      ],
+      [
+        17.84,
+        "lookingtelephone"
+      ],
+      [
+        18.01,
+        "lookingtelephone"
+      ],
+      [
+        18.17,
+        "lookingtelephone"
+      ],
+      [
+        18.34,
+        "lookingtelephone"
+      ],
+      [
+        18.51,
+        "lookingtelephone"
+      ],
+      [
+        18.67,
+        "lookingtelephone"
+      ],
+      [
+        18.84,
+        "lookingtelephone"
+      ],
+      [
+        19.01,
+        "lookingtelephone"
+      ],
+      [
+        19.17,
+        "lookingtelephone"
+      ],
+      [
+        19.34,
+        "lookingtelephone"
+      ],
+      [
+        19.51,
+        "lookingtelephone"
+      ],
+      [
+        19.67,
+        "lookingtelephone"
+      ],
+      [
+        19.84,
+        "lookingtelephone"
+      ],
+      [
+        20.01,
+        "lookingtelephone"
+      ],
+      [
+        20.17,
+        "lookingtelephone"
+      ],
+      [
+        20.34,
+        "lookingtelephone"
+      ],
+      [
+        20.51,
+        "lookingtelephone"
+      ],
+      [
+        20.67,
+        "lookingtelephone"
+      ],
+      [
+        20.84,
+        "lookingtelephone"
+      ],
+      [
+        21.01,
+        "lookingtelephone"
+      ],
+      [
+        21.17,
+        "lookingtelephone"
+      ],
+      [
+        21.34,
+        "lookingtelephone"
+      ],
+      [
+        21.51,
+        "lookingtelephone"
+      ],
+      [
+        21.67,
+        "lookingtelephone"
+      ],
+      [
+        21.84,
+        "lookingtelephone"
+      ],
+      [
+        22.01,
+        "lookingtelephone"
+      ],
+      [
+        22.17,
+        "lookingtelephone"
+      ],
+      [
+        22.34,
+        "lookingtelephone"
+      ],
+      [
+        22.51,
+        "lookingtelephone"
+      ],
+      [
+        22.67,
+        "lookingtelephone"
+      ],
+      [
+        22.84,
+        "lookingtelephone"
+      ],
+      [
+        23.01,
+        "lookingtelephone"
+      ],
+      [
+        23.17,
+        "lookingtelephone"
+      ],
+      [
+        23.34,
+        "lookingtelephone"
+      ],
+      [
+        23.51,
+        "lookingtelephone"
+      ],
+      [
+        23.67,
+        "lookingtelephone"
+      ],
+      [
+        23.84,
+        "lookingtelephone"
+      ],
+      [
+        24.01,
+        "lookingtelephone"
+      ],
+      [
+        24.17,
+        "lookingtelephone"
+      ],
+      [
+        24.34,
+        "lookingtelephone"
+      ],
+      [
+        24.51,
+        "lookingboard"
+      ],
+      [
+        24.67,
+        "lookingboard"
+      ],
+      [
+        24.84,
+        "lookingboard"
+      ],
+      [
+        25.01,
+        "lookingboard"
+      ],
+      [
+        25.18,
+        "lookingboard"
+      ],
+      [
+        25.34,
+        "lookingboard"
+      ],
+      [
+        25.51,
+        "lookingboard"
+      ],
+      [
+        25.68,
+        "lookingboard"
+      ],
+      [
+        25.84,
+        "lookingboard"
+      ],
+      [
+        26.01,
+        "lookingboard"
+      ],
+      [
+        26.18,
+        "lookingboard"
+      ],
+      [
+        26.34,
+        "lookingboard"
+      ],
+      [
+        26.51,
+        "lookingboard"
+      ],
+      [
+        26.68,
+        "lookingboard"
+      ],
+      [
+        26.84,
+        "lookingboard"
+      ],
+      [
+        27.01,
+        "lookingboard"
+      ],
+      [
+        27.18,
+        "lookingboard"
+      ],
+      [
+        27.34,
+        "lookingboard"
+      ],
+      [
+        27.51,
+        "lookingboard"
+      ],
+      [
+        27.68,
+        "lookingboard"
+      ],
+      [
+        27.84,
+        "lookingboard"
+      ],
+      [
+        28.01,
+        "lookingboard"
+      ],
+      [
+        28.18,
+        "lookingboard"
+      ],
+      [
+        28.34,
+        "lookingboard"
+      ],
+      [
+        28.51,
+        "lookingboard"
+      ],
+      [
+        28.68,
+        "lookingboard"
+      ],
+      [
+        28.84,
+        "lookingboard"
+      ]
+    ],
+    "8": [
+      [
+        0.0,
+        "lookingtelephone"
+      ],
+      [
+        0.17,
+        "lookingtelephone"
+      ],
+      [
+        0.33,
+        "lookingtelephone"
+      ],
+      [
+        0.5,
+        "lookingtelephone"
+      ],
+      [
+        0.67,
+        "lookingtelephone"
+      ],
+      [
+        0.83,
+        "lookingtelephone"
+      ],
+      [
+        1.0,
+        "lookingtelephone"
+      ],
+      [
+        1.17,
+        "lookingtelephone"
+      ],
+      [
+        1.33,
+        "lookingtelephone"
+      ],
+      [
+        1.5,
+        "lookingtelephone"
+      ],
+      [
+        1.67,
+        "lookingtelephone"
+      ],
+      [
+        1.83,
+        "lookingtelephone"
+      ],
+      [
+        2.0,
+        "lookingtelephone"
+      ],
+      [
+        2.17,
+        "lookingtelephone"
+      ],
+      [
+        2.33,
+        "lookingtelephone"
+      ],
+      [
+        2.5,
+        "lookingtelephone"
+      ],
+      [
+        2.67,
+        "lookingtelephone"
+      ],
+      [
+        2.83,
+        "lookingtelephone"
+      ],
+      [
+        3.0,
+        "lookingtelephone"
+      ],
+      [
+        3.17,
+        "lookingtelephone"
+      ],
+      [
+        3.33,
+        "lookingtelephone"
+      ],
+      [
+        3.5,
+        "lookingtelephone"
+      ],
+      [
+        3.67,
+        "lookingtelephone"
+      ],
+      [
+        3.83,
+        "lookingtelephone"
+      ],
+      [
+        4.0,
+        "lookingtelephone"
+      ],
+      [
+        4.17,
+        "lookingtelephone"
+      ],
+      [
+        4.33,
+        "lookingtelephone"
+      ],
+      [
+        4.5,
+        "lookingtelephone"
+      ],
+      [
+        4.67,
+        "lookingtelephone"
+      ],
+      [
+        4.83,
+        "lookingtelephone"
+      ],
+      [
+        5.0,
+        "lookingtelephone"
+      ],
+      [
+        5.17,
+        "lookingtelephone"
+      ],
+      [
+        5.34,
+        "lookingtelephone"
+      ],
+      [
+        5.5,
+        "lookingtelephone"
+      ],
+      [
+        5.67,
+        "lookingboard"
+      ],
+      [
+        5.84,
+        "lookingboard"
+      ],
+      [
+        6.0,
+        "lookingboard"
+      ],
+      [
+        6.17,
+        "lookingboard"
+      ],
+      [
+        6.34,
+        "lookingboard"
+      ],
+      [
+        6.5,
+        "lookingboard"
+      ],
+      [
+        6.67,
+        "lookingboard"
+      ],
+      [
+        6.84,
+        "lookingboard"
+      ],
+      [
+        7.0,
+        "lookingtelephone"
+      ],
+      [
+        7.17,
+        "lookingtelephone"
+      ],
+      [
+        7.34,
+        "lookingtelephone"
+      ],
+      [
+        7.5,
+        "lookingtelephone"
+      ],
+      [
+        7.67,
+        "lookingtelephone"
+      ],
+      [
+        7.84,
+        "lookingtelephone"
+      ],
+      [
+        8.0,
+        "lookingtelephone"
+      ],
+      [
+        8.17,
+        "lookingtelephone"
+      ],
+      [
+        8.34,
+        "lookingtelephone"
+      ],
+      [
+        8.5,
+        "lookingtelephone"
+      ],
+      [
+        8.67,
+        "lookingtelephone"
+      ],
+      [
+        8.84,
+        "lookingtelephone"
+      ],
+      [
+        9.0,
+        "lookingtelephone"
+      ],
+      [
+        9.17,
+        "lookingtelephone"
+      ],
+      [
+        9.34,
+        "lookingtelephone"
+      ],
+      [
+        9.5,
+        "lookingtelephone"
+      ],
+      [
+        9.67,
+        "lookingtelephone"
+      ],
+      [
+        9.84,
+        "lookingtelephone"
+      ],
+      [
+        10.0,
+        "lookingtelephone"
+      ],
+      [
+        10.17,
+        "lookingtelephone"
+      ],
+      [
+        10.34,
+        "lookingtelephone"
+      ],
+      [
+        10.5,
+        "lookingtelephone"
+      ],
+      [
+        10.67,
+        "lookingtelephone"
+      ],
+      [
+        10.84,
+        "lookingtelephone"
+      ],
+      [
+        11.0,
+        "lookingtelephone"
+      ],
+      [
+        11.17,
+        "lookingtelephone"
+      ],
+      [
+        11.34,
+        "lookingtelephone"
+      ],
+      [
+        11.5,
+        "lookingtelephone"
+      ],
+      [
+        11.67,
+        "lookingtelephone"
+      ],
+      [
+        11.84,
+        "lookingtelephone"
+      ],
+      [
+        12.0,
+        "lookingtelephone"
+      ],
+      [
+        12.17,
+        "lookingtelephone"
+      ],
+      [
+        12.34,
+        "lookingtelephone"
+      ],
+      [
+        12.5,
+        "lookingtelephone"
+      ],
+      [
+        12.67,
+        "lookingtelephone"
+      ],
+      [
+        12.84,
+        "lookingtelephone"
+      ],
+      [
+        13.0,
+        "lookingtelephone"
+      ],
+      [
+        13.17,
+        "lookingtelephone"
+      ],
+      [
+        13.34,
+        "lookingtelephone"
+      ],
+      [
+        13.5,
+        "lookingtelephone"
+      ],
+      [
+        13.67,
+        "lookingtelephone"
+      ],
+      [
+        13.84,
+        "lookingtelephone"
+      ],
+      [
+        14.0,
+        "lookingtelephone"
+      ],
+      [
+        14.17,
+        "lookingtelephone"
+      ],
+      [
+        14.34,
+        "lookingtelephone"
+      ],
+      [
+        14.5,
+        "lookingtelephone"
+      ],
+      [
+        14.67,
+        "lookingtelephone"
+      ],
+      [
+        14.84,
+        "lookingtelephone"
+      ],
+      [
+        15.01,
+        "lookingtelephone"
+      ],
+      [
+        15.17,
+        "lookingtelephone"
+      ],
+      [
+        15.34,
+        "lookingtelephone"
+      ],
+      [
+        15.51,
+        "lookingtelephone"
+      ],
+      [
+        15.67,
+        "lookingtelephone"
+      ],
+      [
+        15.84,
+        "lookingtelephone"
+      ],
+      [
+        16.01,
+        "lookingtelephone"
+      ],
+      [
+        16.17,
+        "lookingtelephone"
+      ],
+      [
+        16.34,
+        "lookingtelephone"
+      ],
+      [
+        16.51,
+        "lookingtelephone"
+      ],
+      [
+        16.67,
+        "lookingtelephone"
+      ],
+      [
+        16.84,
+        "lookingtelephone"
+      ],
+      [
+        17.01,
+        "lookingtelephone"
+      ],
+      [
+        17.17,
+        "lookingtelephone"
+      ],
+      [
+        17.34,
+        "lookingtelephone"
+      ],
+      [
+        17.51,
+        "lookingtelephone"
+      ],
+      [
+        17.67,
+        "lookingtelephone"
+      ],
+      [
+        17.84,
+        "lookingtelephone"
+      ],
+      [
+        18.01,
+        "lookingtelephone"
+      ],
+      [
+        18.17,
+        "lookingtelephone"
+      ],
+      [
+        18.34,
+        "lookingtelephone"
+      ],
+      [
+        18.51,
+        "lookingtelephone"
+      ],
+      [
+        18.67,
+        "lookingtelephone"
+      ],
+      [
+        18.84,
+        "lookingtelephone"
+      ],
+      [
+        19.01,
+        "lookingtelephone"
+      ],
+      [
+        19.17,
+        "lookingtelephone"
+      ],
+      [
+        19.34,
+        "lookingtelephone"
+      ],
+      [
+        19.51,
+        "lookingtelephone"
+      ],
+      [
+        19.67,
+        "lookingtelephone"
+      ],
+      [
+        19.84,
+        "lookingtelephone"
+      ],
+      [
+        20.01,
+        "lookingtelephone"
+      ],
+      [
+        20.17,
+        "lookingtelephone"
+      ],
+      [
+        20.34,
+        "lookingtelephone"
+      ],
+      [
+        20.51,
+        "lookingtelephone"
+      ],
+      [
+        20.67,
+        "lookingtelephone"
+      ],
+      [
+        20.84,
+        "lookingtelephone"
+      ],
+      [
+        21.01,
+        "lookingtelephone"
+      ],
+      [
+        21.17,
+        "lookingtelephone"
+      ],
+      [
+        21.34,
+        "lookingtelephone"
+      ],
+      [
+        21.51,
+        "lookingtelephone"
+      ],
+      [
+        21.67,
+        "lookingtelephone"
+      ],
+      [
+        21.84,
+        "lookingtelephone"
+      ],
+      [
+        22.01,
+        "lookingtelephone"
+      ],
+      [
+        22.17,
+        "lookingtelephone"
+      ],
+      [
+        22.34,
+        "lookingtelephone"
+      ],
+      [
+        22.51,
+        "lookingtelephone"
+      ],
+      [
+        22.67,
+        "lookingtelephone"
+      ],
+      [
+        22.84,
+        "lookingtelephone"
+      ],
+      [
+        23.01,
+        "lookingtelephone"
+      ],
+      [
+        23.17,
+        "lookingtelephone"
+      ],
+      [
+        23.34,
+        "lookingtelephone"
+      ],
+      [
+        23.51,
+        "lookingtelephone"
+      ],
+      [
+        23.67,
+        "lookingtelephone"
+      ],
+      [
+        23.84,
+        "lookingtelephone"
+      ],
+      [
+        24.01,
+        "lookingtelephone"
+      ],
+      [
+        24.17,
+        "lookingtelephone"
+      ],
+      [
+        24.34,
+        "lookingtelephone"
+      ],
+      [
+        24.51,
+        "lookingtelephone"
+      ],
+      [
+        24.67,
+        "lookingtelephone"
+      ],
+      [
+        24.84,
+        "lookingtelephone"
+      ],
+      [
+        25.01,
+        "lookingtelephone"
+      ],
+      [
+        25.18,
+        "lookingtelephone"
+      ],
+      [
+        25.34,
+        "lookingtelephone"
+      ],
+      [
+        25.51,
+        "lookingtelephone"
+      ],
+      [
+        25.68,
+        "lookingtelephone"
+      ],
+      [
+        25.84,
+        "lookingtelephone"
+      ],
+      [
+        26.01,
+        "lookingtelephone"
+      ],
+      [
+        26.18,
+        "lookingtelephone"
+      ],
+      [
+        26.34,
+        "lookingtelephone"
+      ],
+      [
+        26.51,
+        "lookingtelephone"
+      ],
+      [
+        26.68,
+        "lookingtelephone"
+      ],
+      [
+        26.84,
+        "lookingtelephone"
+      ],
+      [
+        27.01,
+        "lookingtelephone"
+      ],
+      [
+        27.18,
+        "lookingtelephone"
+      ],
+      [
+        27.34,
+        "lookingtelephone"
+      ],
+      [
+        27.51,
+        "lookingtelephone"
+      ],
+      [
+        27.68,
+        "lookingtelephone"
+      ],
+      [
+        27.84,
+        "lookingtelephone"
+      ],
+      [
+        28.01,
+        "lookingtelephone"
+      ],
+      [
+        28.18,
+        "lookingtelephone"
+      ],
+      [
+        28.34,
+        "lookingtelephone"
+      ],
+      [
+        28.51,
+        "lookingtelephone"
+      ],
+      [
+        28.68,
+        "lookingtelephone"
+      ],
+      [
+        28.84,
+        "lookingtelephone"
+      ]
+    ],
+    "9": [
+      [
+        0.0,
+        "lookingtelephone"
+      ],
+      [
+        0.17,
+        "lookingtelephone"
+      ],
+      [
+        0.33,
+        "lookingtelephone"
+      ],
+      [
+        0.5,
+        "lookingtelephone"
+      ],
+      [
+        0.67,
+        "lookingtelephone"
+      ],
+      [
+        0.83,
+        "lookingtelephone"
+      ],
+      [
+        1.0,
+        "lookingtelephone"
+      ],
+      [
+        1.17,
+        "lookingtelephone"
+      ],
+      [
+        1.33,
+        "lookingtelephone"
+      ],
+      [
+        1.5,
+        "lookingtelephone"
+      ],
+      [
+        1.67,
+        "lookingtelephone"
+      ],
+      [
+        1.83,
+        "lookingtelephone"
+      ],
+      [
+        2.0,
+        "lookingtelephone"
+      ],
+      [
+        2.17,
+        "lookingtelephone"
+      ],
+      [
+        2.33,
+        "lookingtelephone"
+      ],
+      [
+        2.5,
+        "lookingtelephone"
+      ],
+      [
+        2.67,
+        "lookingtelephone"
+      ],
+      [
+        2.83,
+        "lookingtelephone"
+      ],
+      [
+        3.0,
+        "lookingtelephone"
+      ],
+      [
+        3.17,
+        "lookingtelephone"
+      ],
+      [
+        3.33,
+        "lookingtelephone"
+      ],
+      [
+        3.5,
+        "lookingtelephone"
+      ],
+      [
+        3.67,
+        "lookingtelephone"
+      ],
+      [
+        3.83,
+        "lookingtelephone"
+      ],
+      [
+        4.0,
+        "lookingtelephone"
+      ],
+      [
+        4.17,
+        "lookingtelephone"
+      ],
+      [
+        4.33,
+        "lookingtelephone"
+      ],
+      [
+        4.5,
+        "lookingtelephone"
+      ],
+      [
+        4.67,
+        "lookingtelephone"
+      ],
+      [
+        4.83,
+        "lookingtelephone"
+      ],
+      [
+        5.0,
+        "lookingtelephone"
+      ],
+      [
+        5.17,
+        "lookingtelephone"
+      ],
+      [
+        5.34,
+        "lookingtelephone"
+      ],
+      [
+        5.5,
+        "lookingtelephone"
+      ],
+      [
+        5.67,
+        "lookingtelephone"
+      ],
+      [
+        5.84,
+        "lookingtelephone"
+      ],
+      [
+        6.0,
+        "lookingtelephone"
+      ],
+      [
+        6.17,
+        "lookingtelephone"
+      ],
+      [
+        6.34,
+        "lookingtelephone"
+      ],
+      [
+        6.5,
+        "lookingtelephone"
+      ],
+      [
+        6.67,
+        "lookingtelephone"
+      ],
+      [
+        6.84,
+        "lookingtelephone"
+      ],
+      [
+        7.0,
+        "lookingtelephone"
+      ],
+      [
+        7.17,
+        "lookingtelephone"
+      ],
+      [
+        7.34,
+        "lookingtelephone"
+      ],
+      [
+        7.5,
+        "lookingtelephone"
+      ],
+      [
+        7.67,
+        "lookingtelephone"
+      ],
+      [
+        7.84,
+        "lookingtelephone"
+      ],
+      [
+        8.0,
+        "lookingtelephone"
+      ],
+      [
+        8.17,
+        "lookingtelephone"
+      ],
+      [
+        8.34,
+        "lookingtelephone"
+      ],
+      [
+        8.5,
+        "lookingtelephone"
+      ],
+      [
+        8.67,
+        "lookingtelephone"
+      ],
+      [
+        8.84,
+        "lookingtelephone"
+      ],
+      [
+        9.0,
+        "lookingtelephone"
+      ],
+      [
+        9.17,
+        "lookingtelephone"
+      ],
+      [
+        9.34,
+        "lookingtelephone"
+      ],
+      [
+        9.5,
+        "lookingtelephone"
+      ],
+      [
+        9.67,
+        "lookingtelephone"
+      ],
+      [
+        9.84,
+        "lookingtelephone"
+      ],
+      [
+        10.0,
+        "lookingtelephone"
+      ],
+      [
+        10.17,
+        "lookingtelephone"
+      ],
+      [
+        10.34,
+        "lookingtelephone"
+      ],
+      [
+        10.5,
+        "lookingtelephone"
+      ],
+      [
+        10.67,
+        "lookingtelephone"
+      ],
+      [
+        10.84,
+        "lookingtelephone"
+      ],
+      [
+        11.0,
+        "lookingtelephone"
+      ],
+      [
+        11.17,
+        "lookingtelephone"
+      ],
+      [
+        11.34,
+        "lookingtelephone"
+      ],
+      [
+        11.5,
+        "lookingtelephone"
+      ],
+      [
+        11.67,
+        "lookingtelephone"
+      ],
+      [
+        11.84,
+        "lookingtelephone"
+      ],
+      [
+        12.0,
+        "lookingtelephone"
+      ],
+      [
+        12.17,
+        "lookingtelephone"
+      ],
+      [
+        12.34,
+        "lookingtelephone"
+      ],
+      [
+        12.5,
+        "lookingtelephone"
+      ],
+      [
+        12.67,
+        "lookingtelephone"
+      ],
+      [
+        12.84,
+        "lookingtelephone"
+      ],
+      [
+        13.0,
+        "lookingtelephone"
+      ],
+      [
+        13.17,
+        "lookingtelephone"
+      ],
+      [
+        13.34,
+        "lookingtelephone"
+      ],
+      [
+        13.5,
+        "lookingtelephone"
+      ],
+      [
+        13.67,
+        "lookingtelephone"
+      ],
+      [
+        13.84,
+        "lookingtelephone"
+      ],
+      [
+        14.0,
+        "lookingtelephone"
+      ],
+      [
+        14.17,
+        "lookingtelephone"
+      ],
+      [
+        14.34,
+        "lookingtelephone"
+      ],
+      [
+        14.5,
+        "lookingtelephone"
+      ],
+      [
+        14.67,
+        "lookingtelephone"
+      ],
+      [
+        14.84,
+        "lookingtelephone"
+      ],
+      [
+        15.01,
+        "lookingtelephone"
+      ],
+      [
+        15.17,
+        "lookingtelephone"
+      ],
+      [
+        15.34,
+        "lookingtelephone"
+      ],
+      [
+        15.51,
+        "lookingtelephone"
+      ],
+      [
+        15.67,
+        "lookingtelephone"
+      ],
+      [
+        15.84,
+        "lookingtelephone"
+      ],
+      [
+        16.01,
+        "lookingtelephone"
+      ],
+      [
+        16.17,
+        "lookingtelephone"
+      ],
+      [
+        16.34,
+        "lookingtelephone"
+      ],
+      [
+        16.51,
+        "lookingtelephone"
+      ],
+      [
+        16.67,
+        "lookingtelephone"
+      ],
+      [
+        16.84,
+        "lookingtelephone"
+      ],
+      [
+        17.01,
+        "lookingtelephone"
+      ],
+      [
+        17.17,
+        "lookingtelephone"
+      ],
+      [
+        17.34,
+        "lookingtelephone"
+      ],
+      [
+        17.51,
+        "lookingtelephone"
+      ],
+      [
+        17.67,
+        "lookingtelephone"
+      ],
+      [
+        17.84,
+        "lookingtelephone"
+      ],
+      [
+        18.01,
+        "lookingtelephone"
+      ],
+      [
+        18.17,
+        "lookingtelephone"
+      ],
+      [
+        18.34,
+        "lookingtelephone"
+      ],
+      [
+        18.51,
+        "lookingtelephone"
+      ],
+      [
+        18.67,
+        "lookingtelephone"
+      ],
+      [
+        18.84,
+        "lookingtelephone"
+      ],
+      [
+        19.01,
+        "lookingtelephone"
+      ],
+      [
+        19.17,
+        "lookingtelephone"
+      ],
+      [
+        19.34,
+        "lookingtelephone"
+      ],
+      [
+        19.51,
+        "lookingtelephone"
+      ],
+      [
+        19.67,
+        "lookingtelephone"
+      ],
+      [
+        19.84,
+        "lookingtelephone"
+      ],
+      [
+        20.01,
+        "lookingtelephone"
+      ],
+      [
+        20.17,
+        "lookingtelephone"
+      ],
+      [
+        20.34,
+        "lookingtelephone"
+      ],
+      [
+        20.51,
+        "lookingtelephone"
+      ],
+      [
+        20.67,
+        "lookingtelephone"
+      ],
+      [
+        20.84,
+        "lookingtelephone"
+      ],
+      [
+        21.01,
+        "lookingtelephone"
+      ],
+      [
+        21.17,
+        "lookingtelephone"
+      ],
+      [
+        21.34,
+        "lookingtelephone"
+      ],
+      [
+        21.51,
+        "lookingtelephone"
+      ],
+      [
+        21.67,
+        "lookingtelephone"
+      ],
+      [
+        21.84,
+        "lookingtelephone"
+      ],
+      [
+        22.01,
+        "lookingtelephone"
+      ],
+      [
+        22.17,
+        "lookingtelephone"
+      ],
+      [
+        22.34,
+        "lookingtelephone"
+      ],
+      [
+        22.51,
+        "lookingtelephone"
+      ],
+      [
+        22.67,
+        "lookingtelephone"
+      ],
+      [
+        22.84,
+        "lookingtelephone"
+      ],
+      [
+        23.01,
+        "lookingtelephone"
+      ],
+      [
+        23.17,
+        "lookingtelephone"
+      ],
+      [
+        23.34,
+        "lookingtelephone"
+      ],
+      [
+        23.51,
+        "lookingtelephone"
+      ],
+      [
+        23.67,
+        "lookingtelephone"
+      ],
+      [
+        23.84,
+        "lookingtelephone"
+      ],
+      [
+        24.01,
+        "lookingtelephone"
+      ],
+      [
+        24.17,
+        "lookingtelephone"
+      ],
+      [
+        24.34,
+        "lookingtelephone"
+      ],
+      [
+        24.51,
+        "lookingtelephone"
+      ]
+    ],
+    "10": [
+      [
+        0.0,
+        "lookingboard"
+      ],
+      [
+        0.17,
+        "lookingboard"
+      ],
+      [
+        0.33,
+        "lookingboard"
+      ],
+      [
+        0.5,
+        "lookingboard"
+      ],
+      [
+        0.67,
+        "lookingboard"
+      ],
+      [
+        0.83,
+        "lookingboard"
+      ],
+      [
+        1.0,
+        "lookingboard"
+      ],
+      [
+        1.17,
+        "lookingboard"
+      ],
+      [
+        1.33,
+        "lookingboard"
+      ],
+      [
+        1.5,
+        "lookingboard"
+      ],
+      [
+        1.67,
+        "lookingboard"
+      ],
+      [
+        1.83,
+        "lookingboard"
+      ],
+      [
+        2.0,
+        "lookingboard"
+      ],
+      [
+        2.17,
+        "lookingboard"
+      ],
+      [
+        2.33,
+        "lookingboard"
+      ],
+      [
+        2.5,
+        "lookingboard"
+      ],
+      [
+        2.67,
+        "lookingboard"
+      ],
+      [
+        2.83,
+        "lookingboard"
+      ],
+      [
+        3.0,
+        "lookingboard"
+      ],
+      [
+        3.17,
+        "lookingboard"
+      ],
+      [
+        3.33,
+        "lookingboard"
+      ],
+      [
+        3.5,
+        "lookingboard"
+      ],
+      [
+        3.67,
+        "lookingboard"
+      ],
+      [
+        3.83,
+        "lookingboard"
+      ],
+      [
+        4.0,
+        "lookingboard"
+      ],
+      [
+        4.17,
+        "lookingboard"
+      ],
+      [
+        4.33,
+        "lookingboard"
+      ],
+      [
+        4.5,
+        "lookingboard"
+      ],
+      [
+        4.67,
+        "lookingboard"
+      ],
+      [
+        4.83,
+        "lookingboard"
+      ],
+      [
+        5.0,
+        "lookingboard"
+      ],
+      [
+        5.17,
+        "lookingboard"
+      ],
+      [
+        5.5,
+        "lookingboard"
+      ],
+      [
+        5.67,
+        "lookingboard"
+      ],
+      [
+        5.84,
+        "lookingboard"
+      ],
+      [
+        6.17,
+        "lookingboard"
+      ],
+      [
+        6.34,
+        "lookingaround"
+      ],
+      [
+        6.5,
+        "lookingaround"
+      ],
+      [
+        6.67,
+        "lookingaround"
+      ],
+      [
+        6.84,
+        "lookingaround"
+      ],
+      [
+        7.0,
+        "lookingaround"
+      ],
+      [
+        7.17,
+        "lookingaround"
+      ],
+      [
+        7.34,
+        "lookingaround"
+      ],
+      [
+        7.5,
+        "lookingaround"
+      ],
+      [
+        7.67,
+        "lookingaround"
+      ],
+      [
+        7.84,
+        "lookingaround"
+      ],
+      [
+        8.0,
+        "lookingaround"
+      ],
+      [
+        8.17,
+        "lookingaround"
+      ],
+      [
+        8.34,
+        "lookingaround"
+      ],
+      [
+        8.5,
+        "lookingaround"
+      ],
+      [
+        8.67,
+        "lookingaround"
+      ],
+      [
+        8.84,
+        "lookingaround"
+      ],
+      [
+        9.0,
+        "lookingaround"
+      ],
+      [
+        9.17,
+        "lookingaround"
+      ],
+      [
+        9.34,
+        "lookingaround"
+      ],
+      [
+        9.5,
+        "lookingaround"
+      ],
+      [
+        9.67,
+        "lookingaround"
+      ],
+      [
+        9.84,
+        "lookingaround"
+      ],
+      [
+        10.0,
+        "lookingaround"
+      ],
+      [
+        10.17,
+        "lookingaround"
+      ],
+      [
+        10.34,
+        "lookingaround"
+      ],
+      [
+        10.5,
+        "lookingaround"
+      ],
+      [
+        10.67,
+        "lookingaround"
+      ],
+      [
+        10.84,
+        "lookingaround"
+      ],
+      [
+        11.0,
+        "lookingaround"
+      ],
+      [
+        11.17,
+        "lookingaround"
+      ],
+      [
+        11.34,
+        "lookingaround"
+      ],
+      [
+        11.5,
+        "lookingaround"
+      ],
+      [
+        11.67,
+        "lookingaround"
+      ],
+      [
+        11.84,
+        "lookingaround"
+      ],
+      [
+        12.0,
+        "lookingaround"
+      ],
+      [
+        12.17,
+        "lookingaround"
+      ],
+      [
+        12.34,
+        "lookingaround"
+      ],
+      [
+        12.5,
+        "lookingaround"
+      ],
+      [
+        12.67,
+        "lookingaround"
+      ],
+      [
+        12.84,
+        "lookingaround"
+      ],
+      [
+        13.0,
+        "lookingaround"
+      ],
+      [
+        13.17,
+        "lookingaround"
+      ],
+      [
+        13.34,
+        "lookingaround"
+      ],
+      [
+        13.5,
+        "lookingaround"
+      ],
+      [
+        13.67,
+        "lookingaround"
+      ],
+      [
+        13.84,
+        "lookingaround"
+      ],
+      [
+        14.0,
+        "lookingaround"
+      ],
+      [
+        14.17,
+        "lookingaround"
+      ],
+      [
+        14.34,
+        "lookingaround"
+      ],
+      [
+        14.5,
+        "lookingaround"
+      ],
+      [
+        14.67,
+        "lookingaround"
+      ],
+      [
+        14.84,
+        "lookingaround"
+      ],
+      [
+        15.01,
+        "lookingaround"
+      ],
+      [
+        15.17,
+        "lookingaround"
+      ],
+      [
+        15.34,
+        "lookingaround"
+      ],
+      [
+        15.51,
+        "lookingaround"
+      ],
+      [
+        15.67,
+        "lookingaround"
+      ],
+      [
+        15.84,
+        "lookingaround"
+      ],
+      [
+        16.01,
+        "lookingaround"
+      ],
+      [
+        16.17,
+        "lookingaround"
+      ],
+      [
+        16.34,
+        "lookingaround"
+      ],
+      [
+        16.51,
+        "lookingaround"
+      ],
+      [
+        16.67,
+        "lookingaround"
+      ],
+      [
+        16.84,
+        "lookingaround"
+      ],
+      [
+        17.01,
+        "lookingaround"
+      ],
+      [
+        17.17,
+        "lookingaround"
+      ],
+      [
+        17.34,
+        "lookingaround"
+      ],
+      [
+        17.51,
+        "lookingaround"
+      ],
+      [
+        17.67,
+        "lookingaround"
+      ],
+      [
+        17.84,
+        "lookingaround"
+      ],
+      [
+        18.01,
+        "lookingaround"
+      ],
+      [
+        18.17,
+        "lookingaround"
+      ],
+      [
+        18.34,
+        "lookingaround"
+      ],
+      [
+        18.51,
+        "lookingaround"
+      ],
+      [
+        18.67,
+        "lookingaround"
+      ],
+      [
+        18.84,
+        "lookingaround"
+      ],
+      [
+        19.01,
+        "lookingaround"
+      ],
+      [
+        19.34,
+        "lookingaround"
+      ],
+      [
+        19.51,
+        "lookingaround"
+      ],
+      [
+        19.67,
+        "lookingaround"
+      ],
+      [
+        19.84,
+        "lookingaround"
+      ],
+      [
+        20.01,
+        "lookingaround"
+      ],
+      [
+        20.17,
+        "lookingaround"
+      ],
+      [
+        20.34,
+        "lookingaround"
+      ],
+      [
+        20.51,
+        "lookingaround"
+      ],
+      [
+        20.67,
+        "lookingaround"
+      ],
+      [
+        20.84,
+        "lookingaround"
+      ],
+      [
+        21.01,
+        "lookingaround"
+      ],
+      [
+        21.17,
+        "lookingaround"
+      ],
+      [
+        21.34,
+        "lookingaround"
+      ],
+      [
+        21.51,
+        "lookingaround"
+      ],
+      [
+        21.67,
+        "lookingaround"
+      ],
+      [
+        21.84,
+        "lookingaround"
+      ],
+      [
+        22.01,
+        "lookingaround"
+      ],
+      [
+        22.17,
+        "lookingaround"
+      ],
+      [
+        22.34,
+        "lookingaround"
+      ],
+      [
+        22.51,
+        "lookingaround"
+      ],
+      [
+        22.67,
+        "lookingaround"
+      ],
+      [
+        22.84,
+        "lookingaround"
+      ],
+      [
+        23.01,
+        "lookingaround"
+      ],
+      [
+        23.17,
+        "lookingaround"
+      ],
+      [
+        23.34,
+        "lookingaround"
+      ],
+      [
+        23.51,
+        "lookingaround"
+      ],
+      [
+        23.67,
+        "lookingaround"
+      ],
+      [
+        23.84,
+        "lookingaround"
+      ],
+      [
+        24.01,
+        "lookingaround"
+      ],
+      [
+        24.34,
+        "lookingaround"
+      ],
+      [
+        24.51,
+        "lookingaround"
+      ],
+      [
+        24.67,
+        "lookingaround"
+      ],
+      [
+        24.84,
+        "lookingaround"
+      ],
+      [
+        25.01,
+        "lookingaround"
+      ],
+      [
+        25.18,
+        "lookingaround"
+      ],
+      [
+        25.34,
+        "lookingaround"
+      ],
+      [
+        25.51,
+        "lookingaround"
+      ],
+      [
+        25.68,
+        "lookingaround"
+      ],
+      [
+        25.84,
+        "lookingaround"
+      ],
+      [
+        26.01,
+        "lookingaround"
+      ],
+      [
+        26.18,
+        "lookingaround"
+      ],
+      [
+        26.34,
+        "lookingaround"
+      ],
+      [
+        26.51,
+        "lookingaround"
+      ],
+      [
+        26.68,
+        "lookingaround"
+      ],
+      [
+        26.84,
+        "lookingaround"
+      ],
+      [
+        27.01,
+        "lookingaround"
+      ],
+      [
+        27.18,
+        "lookingaround"
+      ],
+      [
+        27.34,
+        "lookingaround"
+      ],
+      [
+        27.51,
+        "lookingaround"
+      ],
+      [
+        27.68,
+        "lookingaround"
+      ],
+      [
+        27.84,
+        "lookingaround"
+      ]
+    ],
+    "11": [
+      [
+        0.0,
+        "lookingboard"
+      ],
+      [
+        0.17,
+        "lookingboard"
+      ],
+      [
+        0.33,
+        "lookingboard"
+      ],
+      [
+        0.5,
+        "lookingboard"
+      ],
+      [
+        0.67,
+        "lookingboard"
+      ],
+      [
+        0.83,
+        "lookingboard"
+      ],
+      [
+        1.17,
+        "lookingboard"
+      ],
+      [
+        1.33,
+        "lookingboard"
+      ],
+      [
+        1.5,
+        "lookingboard"
+      ],
+      [
+        1.67,
+        "lookingboard"
+      ],
+      [
+        2.0,
+        "lookingboard"
+      ],
+      [
+        2.17,
+        "lookingboard"
+      ],
+      [
+        2.33,
+        "lookingboard"
+      ],
+      [
+        2.5,
+        "lookingboard"
+      ],
+      [
+        2.83,
+        "lookingboard"
+      ],
+      [
+        3.0,
+        "lookingboard"
+      ],
+      [
+        3.17,
+        "lookingtelephone"
+      ],
+      [
+        3.33,
+        "lookingtelephone"
+      ],
+      [
+        3.5,
+        "lookingtelephone"
+      ],
+      [
+        3.67,
+        "lookingtelephone"
+      ],
+      [
+        3.83,
+        "lookingtelephone"
+      ],
+      [
+        4.0,
+        "lookingtelephone"
+      ],
+      [
+        4.17,
+        "lookingtelephone"
+      ],
+      [
+        4.33,
+        "lookingtelephone"
+      ],
+      [
+        4.5,
+        "lookingtelephone"
+      ],
+      [
+        4.67,
+        "lookingtelephone"
+      ],
+      [
+        4.83,
+        "lookingtelephone"
+      ],
+      [
+        5.0,
+        "lookingtelephone"
+      ],
+      [
+        5.17,
+        "lookingtelephone"
+      ],
+      [
+        5.34,
+        "lookingtelephone"
+      ],
+      [
+        5.5,
+        "lookingtelephone"
+      ],
+      [
+        5.67,
+        "lookingtelephone"
+      ],
+      [
+        5.84,
+        "lookingtelephone"
+      ],
+      [
+        6.0,
+        "lookingtelephone"
+      ],
+      [
+        6.17,
+        "lookingtelephone"
+      ],
+      [
+        6.34,
+        "lookingtelephone"
+      ],
+      [
+        6.5,
+        "lookingtelephone"
+      ],
+      [
+        6.67,
+        "lookingtelephone"
+      ],
+      [
+        6.84,
+        "lookingtelephone"
+      ],
+      [
+        7.0,
+        "lookingtelephone"
+      ],
+      [
+        7.17,
+        "lookingtelephone"
+      ],
+      [
+        7.34,
+        "lookingtelephone"
+      ],
+      [
+        7.5,
+        "lookingtelephone"
+      ],
+      [
+        7.67,
+        "lookingtelephone"
+      ],
+      [
+        7.84,
+        "lookingtelephone"
+      ],
+      [
+        8.0,
+        "lookingtelephone"
+      ],
+      [
+        8.17,
+        "lookingtelephone"
+      ],
+      [
+        8.34,
+        "lookingtelephone"
+      ],
+      [
+        8.5,
+        "lookingtelephone"
+      ],
+      [
+        8.67,
+        "lookingtelephone"
+      ],
+      [
+        8.84,
+        "lookingtelephone"
+      ],
+      [
+        9.0,
+        "lookingtelephone"
+      ],
+      [
+        9.17,
+        "lookingtelephone"
+      ],
+      [
+        9.34,
+        "lookingtelephone"
+      ],
+      [
+        9.5,
+        "lookingtelephone"
+      ],
+      [
+        9.67,
+        "lookingtelephone"
+      ],
+      [
+        9.84,
+        "lookingtelephone"
+      ],
+      [
+        10.0,
+        "lookingtelephone"
+      ],
+      [
+        10.17,
+        "lookingtelephone"
+      ],
+      [
+        10.34,
+        "lookingtelephone"
+      ],
+      [
+        10.5,
+        "lookingtelephone"
+      ],
+      [
+        10.67,
+        "lookingtelephone"
+      ],
+      [
+        10.84,
+        "lookingtelephone"
+      ],
+      [
+        11.0,
+        "lookingtelephone"
+      ],
+      [
+        11.17,
+        "lookingtelephone"
+      ],
+      [
+        11.34,
+        "lookingtelephone"
+      ],
+      [
+        11.5,
+        "lookingtelephone"
+      ],
+      [
+        11.67,
+        "lookingtelephone"
+      ],
+      [
+        11.84,
+        "lookingtelephone"
+      ],
+      [
+        12.0,
+        "lookingtelephone"
+      ],
+      [
+        12.17,
+        "lookingtelephone"
+      ],
+      [
+        12.34,
+        "lookingtelephone"
+      ],
+      [
+        12.5,
+        "lookingtelephone"
+      ],
+      [
+        12.67,
+        "lookingtelephone"
+      ],
+      [
+        12.84,
+        "lookingtelephone"
+      ],
+      [
+        13.0,
+        "lookingtelephone"
+      ],
+      [
+        13.17,
+        "lookingtelephone"
+      ],
+      [
+        13.34,
+        "lookingtelephone"
+      ],
+      [
+        13.5,
+        "lookingtelephone"
+      ],
+      [
+        13.67,
+        "lookingtelephone"
+      ],
+      [
+        13.84,
+        "lookingtelephone"
+      ],
+      [
+        14.0,
+        "lookingtelephone"
+      ],
+      [
+        14.17,
+        "lookingtelephone"
+      ],
+      [
+        14.34,
+        "lookingtelephone"
+      ],
+      [
+        14.5,
+        "lookingtelephone"
+      ],
+      [
+        14.67,
+        "lookingtelephone"
+      ],
+      [
+        14.84,
+        "lookingtelephone"
+      ],
+      [
+        15.01,
+        "lookingtelephone"
+      ],
+      [
+        15.17,
+        "lookingtelephone"
+      ],
+      [
+        15.34,
+        "lookingtelephone"
+      ],
+      [
+        15.51,
+        "lookingtelephone"
+      ],
+      [
+        15.67,
+        "lookingtelephone"
+      ],
+      [
+        15.84,
+        "lookingtelephone"
+      ],
+      [
+        16.01,
+        "lookingtelephone"
+      ],
+      [
+        16.17,
+        "lookingtelephone"
+      ],
+      [
+        16.34,
+        "lookingtelephone"
+      ],
+      [
+        16.51,
+        "lookingtelephone"
+      ],
+      [
+        16.67,
+        "lookingtelephone"
+      ],
+      [
+        16.84,
+        "lookingtelephone"
+      ],
+      [
+        17.84,
+        "lookingtelephone"
+      ],
+      [
+        18.01,
+        "lookingtelephone"
+      ],
+      [
+        18.17,
+        "lookingtelephone"
+      ],
+      [
+        18.34,
+        "lookingtelephone"
+      ],
+      [
+        18.51,
+        "lookingtelephone"
+      ],
+      [
+        18.67,
+        "lookingtelephone"
+      ],
+      [
+        18.84,
+        "lookingtelephone"
+      ],
+      [
+        19.01,
+        "lookingtelephone"
+      ],
+      [
+        19.17,
+        "lookingtelephone"
+      ],
+      [
+        19.34,
+        "lookingtelephone"
+      ],
+      [
+        19.51,
+        "lookingtelephone"
+      ],
+      [
+        19.67,
+        "lookingtelephone"
+      ],
+      [
+        19.84,
+        "lookingtelephone"
+      ],
+      [
+        20.01,
+        "lookingtelephone"
+      ],
+      [
+        20.17,
+        "lookingtelephone"
+      ],
+      [
+        20.34,
+        "lookingtelephone"
+      ],
+      [
+        20.51,
+        "lookingtelephone"
+      ],
+      [
+        20.67,
+        "lookingtelephone"
+      ],
+      [
+        20.84,
+        "lookingtelephone"
+      ],
+      [
+        21.01,
+        "lookingtelephone"
+      ],
+      [
+        21.17,
+        "lookingtelephone"
+      ],
+      [
+        21.34,
+        "lookingtelephone"
+      ],
+      [
+        21.51,
+        "lookingtelephone"
+      ],
+      [
+        21.67,
+        "lookingtelephone"
+      ],
+      [
+        21.84,
+        "lookingtelephone"
+      ],
+      [
+        22.01,
+        "lookingtelephone"
+      ],
+      [
+        22.17,
+        "lookingtelephone"
+      ],
+      [
+        22.34,
+        "lookingtelephone"
+      ],
+      [
+        22.51,
+        "lookingtelephone"
+      ],
+      [
+        22.67,
+        "lookingtelephone"
+      ],
+      [
+        22.84,
+        "lookingtelephone"
+      ],
+      [
+        23.01,
+        "lookingtelephone"
+      ],
+      [
+        23.17,
+        "lookingtelephone"
+      ],
+      [
+        23.34,
+        "lookingtelephone"
+      ],
+      [
+        23.51,
+        "lookingtelephone"
+      ],
+      [
+        23.67,
+        "lookingtelephone"
+      ],
+      [
+        23.84,
+        "lookingtelephone"
+      ],
+      [
+        24.01,
+        "lookingtelephone"
+      ],
+      [
+        24.17,
+        "lookingtelephone"
+      ],
+      [
+        24.34,
+        "lookingtelephone"
+      ],
+      [
+        24.51,
+        "lookingtelephone"
+      ],
+      [
+        24.67,
+        "lookingtelephone"
+      ],
+      [
+        24.84,
+        "lookingtelephone"
+      ],
+      [
+        25.01,
+        "lookingtelephone"
+      ]
+    ],
+    "12": [
+      [
+        0.0,
+        "lookingaround"
+      ],
+      [
+        0.17,
+        "lookingaround"
+      ],
+      [
+        0.33,
+        "lookingaround"
+      ],
+      [
+        0.5,
+        "lookingaround"
+      ],
+      [
+        0.67,
+        "lookingaround"
+      ],
+      [
+        0.83,
+        "lookingaround"
+      ],
+      [
+        1.0,
+        "lookingaround"
+      ],
+      [
+        1.17,
+        "lookingaround"
+      ],
+      [
+        1.33,
+        "lookingaround"
+      ],
+      [
+        1.5,
+        "lookingaround"
+      ],
+      [
+        1.67,
+        "lookingaround"
+      ],
+      [
+        1.83,
+        "lookingaround"
+      ],
+      [
+        2.0,
+        "lookingaround"
+      ],
+      [
+        2.17,
+        "lookingboard"
+      ],
+      [
+        2.33,
+        "lookingboard"
+      ],
+      [
+        2.5,
+        "lookingboard"
+      ],
+      [
+        2.67,
+        "lookingboard"
+      ],
+      [
+        2.83,
+        "lookingboard"
+      ],
+      [
+        3.0,
+        "lookingboard"
+      ],
+      [
+        3.17,
+        "lookingboard"
+      ],
+      [
+        3.33,
+        "lookingboard"
+      ],
+      [
+        3.5,
+        "lookingboard"
+      ],
+      [
+        3.67,
+        "lookingboard"
+      ],
+      [
+        3.83,
+        "lookingboard"
+      ],
+      [
+        4.0,
+        "lookingboard"
+      ],
+      [
+        4.17,
+        "lookingboard"
+      ],
+      [
+        4.33,
+        "lookingboard"
+      ],
+      [
+        4.5,
+        "lookingboard"
+      ],
+      [
+        4.67,
+        "lookingaround"
+      ],
+      [
+        4.83,
+        "lookingaround"
+      ],
+      [
+        5.0,
+        "lookingaround"
+      ],
+      [
+        5.17,
+        "lookingaround"
+      ],
+      [
+        5.34,
+        "lookingaround"
+      ],
+      [
+        5.5,
+        "lookingaround"
+      ],
+      [
+        5.67,
+        "lookingaround"
+      ],
+      [
+        5.84,
+        "lookingaround"
+      ],
+      [
+        6.0,
+        "lookingaround"
+      ],
+      [
+        6.17,
+        "lookingaround"
+      ],
+      [
+        6.34,
+        "lookingaround"
+      ],
+      [
+        6.5,
+        "lookingaround"
+      ],
+      [
+        6.67,
+        "lookingaround"
+      ],
+      [
+        6.84,
+        "lookingaround"
+      ],
+      [
+        7.0,
+        "lookingaround"
+      ],
+      [
+        7.17,
+        "lookingaround"
+      ],
+      [
+        7.34,
+        "lookingtelephone"
+      ],
+      [
+        7.5,
+        "lookingtelephone"
+      ],
+      [
+        7.67,
+        "lookingtelephone"
+      ],
+      [
+        7.84,
+        "lookingtelephone"
+      ],
+      [
+        8.0,
+        "lookingtelephone"
+      ],
+      [
+        8.17,
+        "lookingtelephone"
+      ],
+      [
+        8.34,
+        "lookingtelephone"
+      ],
+      [
+        8.5,
+        "lookingtelephone"
+      ],
+      [
+        8.67,
+        "lookingtelephone"
+      ],
+      [
+        8.84,
+        "lookingtelephone"
+      ],
+      [
+        9.0,
+        "lookingtelephone"
+      ],
+      [
+        9.17,
+        "lookingtelephone"
+      ],
+      [
+        9.34,
+        "lookingtelephone"
+      ],
+      [
+        9.5,
+        "lookingtelephone"
+      ],
+      [
+        9.67,
+        "lookingtelephone"
+      ],
+      [
+        9.84,
+        "lookingtelephone"
+      ],
+      [
+        10.0,
+        "lookingtelephone"
+      ],
+      [
+        10.17,
+        "lookingtelephone"
+      ],
+      [
+        10.34,
+        "lookingtelephone"
+      ],
+      [
+        10.5,
+        "lookingtelephone"
+      ],
+      [
+        10.67,
+        "lookingtelephone"
+      ],
+      [
+        10.84,
+        "lookingtelephone"
+      ],
+      [
+        11.0,
+        "lookingtelephone"
+      ],
+      [
+        11.17,
+        "lookingtelephone"
+      ],
+      [
+        11.34,
+        "lookingtelephone"
+      ],
+      [
+        11.5,
+        "lookingtelephone"
+      ],
+      [
+        11.67,
+        "lookingtelephone"
+      ],
+      [
+        11.84,
+        "lookingtelephone"
+      ],
+      [
+        12.0,
+        "lookingtelephone"
+      ],
+      [
+        12.17,
+        "lookingtelephone"
+      ],
+      [
+        12.34,
+        "lookingtelephone"
+      ],
+      [
+        12.5,
+        "lookingtelephone"
+      ],
+      [
+        12.67,
+        "lookingtelephone"
+      ],
+      [
+        12.84,
+        "lookingtelephone"
+      ],
+      [
+        13.0,
+        "lookingtelephone"
+      ],
+      [
+        13.17,
+        "lookingtelephone"
+      ],
+      [
+        13.34,
+        "lookingtelephone"
+      ],
+      [
+        13.5,
+        "lookingtelephone"
+      ],
+      [
+        13.67,
+        "lookingtelephone"
+      ],
+      [
+        13.84,
+        "lookingtelephone"
+      ],
+      [
+        14.0,
+        "lookingtelephone"
+      ],
+      [
+        14.17,
+        "lookingtelephone"
+      ],
+      [
+        14.34,
+        "lookingtelephone"
+      ],
+      [
+        14.5,
+        "lookingtelephone"
+      ],
+      [
+        14.67,
+        "lookingtelephone"
+      ],
+      [
+        14.84,
+        "lookingtelephone"
+      ],
+      [
+        15.01,
+        "lookingtelephone"
+      ],
+      [
+        15.17,
+        "lookingtelephone"
+      ],
+      [
+        15.34,
+        "lookingtelephone"
+      ],
+      [
+        15.51,
+        "lookingtelephone"
+      ],
+      [
+        15.67,
+        "lookingtelephone"
+      ],
+      [
+        15.84,
+        "lookingtelephone"
+      ],
+      [
+        16.01,
+        "lookingtelephone"
+      ],
+      [
+        16.17,
+        "lookingtelephone"
+      ],
+      [
+        16.34,
+        "lookingtelephone"
+      ],
+      [
+        16.51,
+        "lookingtelephone"
+      ],
+      [
+        16.67,
+        "lookingtelephone"
+      ],
+      [
+        16.84,
+        "lookingtelephone"
+      ],
+      [
+        17.01,
+        "lookingtelephone"
+      ],
+      [
+        17.17,
+        "lookingtelephone"
+      ],
+      [
+        17.34,
+        "lookingtelephone"
+      ],
+      [
+        17.51,
+        "lookingtelephone"
+      ],
+      [
+        17.67,
+        "lookingtelephone"
+      ],
+      [
+        17.84,
+        "lookingtelephone"
+      ],
+      [
+        18.01,
+        "lookingtelephone"
+      ],
+      [
+        18.17,
+        "lookingtelephone"
+      ],
+      [
+        18.34,
+        "lookingtelephone"
+      ],
+      [
+        18.51,
+        "lookingtelephone"
+      ],
+      [
+        18.67,
+        "lookingtelephone"
+      ],
+      [
+        18.84,
+        "lookingtelephone"
+      ],
+      [
+        19.01,
+        "lookingtelephone"
+      ],
+      [
+        19.17,
+        "lookingtelephone"
+      ],
+      [
+        19.34,
+        "lookingtelephone"
+      ],
+      [
+        19.51,
+        "lookingtelephone"
+      ],
+      [
+        19.67,
+        "lookingtelephone"
+      ],
+      [
+        19.84,
+        "lookingtelephone"
+      ],
+      [
+        20.01,
+        "lookingtelephone"
+      ],
+      [
+        20.17,
+        "lookingtelephone"
+      ],
+      [
+        20.34,
+        "lookingtelephone"
+      ],
+      [
+        20.51,
+        "lookingtelephone"
+      ],
+      [
+        20.67,
+        "lookingtelephone"
+      ],
+      [
+        20.84,
+        "lookingtelephone"
+      ],
+      [
+        21.01,
+        "lookingtelephone"
+      ],
+      [
+        21.17,
+        "lookingtelephone"
+      ],
+      [
+        21.34,
+        "lookingtelephone"
+      ],
+      [
+        21.51,
+        "lookingtelephone"
+      ],
+      [
+        21.67,
+        "lookingtelephone"
+      ],
+      [
+        21.84,
+        "lookingtelephone"
+      ],
+      [
+        22.01,
+        "lookingtelephone"
+      ],
+      [
+        22.17,
+        "lookingtelephone"
+      ],
+      [
+        22.34,
+        "lookingtelephone"
+      ],
+      [
+        22.51,
+        "lookingtelephone"
+      ],
+      [
+        22.67,
+        "lookingtelephone"
+      ],
+      [
+        22.84,
+        "lookingtelephone"
+      ],
+      [
+        23.01,
+        "lookingtelephone"
+      ],
+      [
+        23.17,
+        "lookingtelephone"
+      ],
+      [
+        23.34,
+        "lookingtelephone"
+      ],
+      [
+        23.51,
+        "lookingtelephone"
+      ],
+      [
+        23.67,
+        "lookingtelephone"
+      ],
+      [
+        23.84,
+        "lookingtelephone"
+      ],
+      [
+        24.01,
+        "lookingtelephone"
+      ],
+      [
+        24.17,
+        "lookingtelephone"
+      ],
+      [
+        24.34,
+        "lookingtelephone"
+      ],
+      [
+        24.67,
+        "lookingaround"
+      ],
+      [
+        24.84,
+        "lookingaround"
+      ],
+      [
+        25.01,
+        "lookingaround"
+      ],
+      [
+        25.18,
+        "lookingaround"
+      ],
+      [
+        25.34,
+        "lookingaround"
+      ],
+      [
+        25.51,
+        "lookingaround"
+      ],
+      [
+        25.68,
+        "lookingboard"
+      ],
+      [
+        25.84,
+        "lookingboard"
+      ],
+      [
+        26.01,
+        "lookingboard"
+      ],
+      [
+        26.18,
+        "lookingboard"
+      ],
+      [
+        26.34,
+        "lookingboard"
+      ],
+      [
+        26.51,
+        "lookingboard"
+      ],
+      [
+        26.68,
+        "lookingboard"
+      ],
+      [
+        26.84,
+        "lookingboard"
+      ],
+      [
+        27.01,
+        "lookingboard"
+      ],
+      [
+        27.18,
+        "lookingboard"
+      ],
+      [
+        27.51,
+        "lookingaround"
+      ],
+      [
+        27.68,
+        "lookingaround"
+      ],
+      [
+        27.84,
+        "lookingaround"
+      ],
+      [
+        28.01,
+        "lookingaround"
+      ],
+      [
+        28.18,
+        "lookingaround"
+      ],
+      [
+        28.34,
+        "lookingaround"
+      ],
+      [
+        28.51,
+        "lookingaround"
+      ],
+      [
+        28.68,
+        "lookingaround"
+      ],
+      [
+        28.84,
+        "lookingaround"
+      ]
+    ],
+    "13": [
+      [
+        1.0,
+        "lookingboard"
+      ],
+      [
+        1.17,
+        "lookingboard"
+      ],
+      [
+        1.33,
+        "lookingboard"
+      ],
+      [
+        1.5,
+        "lookingboard"
+      ],
+      [
+        1.67,
+        "lookingboard"
+      ],
+      [
+        1.83,
+        "lookingboard"
+      ],
+      [
+        2.0,
+        "lookingboard"
+      ],
+      [
+        2.17,
+        "lookingboard"
+      ],
+      [
+        2.33,
+        "lookingboard"
+      ],
+      [
+        2.5,
+        "lookingboard"
+      ],
+      [
+        2.67,
+        "lookingboard"
+      ],
+      [
+        2.83,
+        "lookingboard"
+      ],
+      [
+        3.0,
+        "lookingboard"
+      ],
+      [
+        3.33,
+        "lookingboard"
+      ],
+      [
+        3.5,
+        "lookingboard"
+      ],
+      [
+        3.67,
+        "lookingboard"
+      ],
+      [
+        3.83,
+        "lookingboard"
+      ],
+      [
+        4.0,
+        "lookingboard"
+      ],
+      [
+        4.17,
+        "lookingboard"
+      ],
+      [
+        4.33,
+        "lookingboard"
+      ],
+      [
+        4.5,
+        "lookingboard"
+      ],
+      [
+        4.67,
+        "lookingboard"
+      ],
+      [
+        4.83,
+        "lookingboard"
+      ],
+      [
+        5.0,
+        "lookingboard"
+      ],
+      [
+        5.17,
+        "lookingboard"
+      ],
+      [
+        5.34,
+        "lookingboard"
+      ],
+      [
+        5.5,
+        "lookingboard"
+      ],
+      [
+        5.67,
+        "lookingboard"
+      ],
+      [
+        5.84,
+        "lookingboard"
+      ],
+      [
+        6.0,
+        "lookingboard"
+      ],
+      [
+        6.17,
+        "lookingboard"
+      ],
+      [
+        6.34,
+        "lookingboard"
+      ],
+      [
+        6.5,
+        "lookingboard"
+      ],
+      [
+        6.67,
+        "lookingboard"
+      ],
+      [
+        6.84,
+        "lookingboard"
+      ],
+      [
+        7.5,
+        "lookingboard"
+      ],
+      [
+        7.67,
+        "lookingboard"
+      ],
+      [
+        8.0,
+        "lookingboard"
+      ],
+      [
+        9.84,
+        "lookingboard"
+      ],
+      [
+        10.0,
+        "lookingboard"
+      ],
+      [
+        10.17,
+        "lookingboard"
+      ],
+      [
+        10.34,
+        "lookingboard"
+      ],
+      [
+        10.5,
+        "lookingboard"
+      ],
+      [
+        10.67,
+        "lookingboard"
+      ],
+      [
+        10.84,
+        "lookingboard"
+      ],
+      [
+        11.0,
+        "lookingboard"
+      ],
+      [
+        11.17,
+        "lookingboard"
+      ],
+      [
+        11.34,
+        "lookingaround"
+      ],
+      [
+        11.5,
+        "lookingaround"
+      ],
+      [
+        11.67,
+        "lookingaround"
+      ],
+      [
+        12.0,
+        "lookingaround"
+      ],
+      [
+        12.17,
+        "lookingaround"
+      ],
+      [
+        12.34,
+        "lookingaround"
+      ],
+      [
+        12.5,
+        "lookingaround"
+      ],
+      [
+        12.67,
+        "lookingaround"
+      ],
+      [
+        12.84,
+        "lookingaround"
+      ],
+      [
+        13.0,
+        "lookingaround"
+      ],
+      [
+        13.17,
+        "lookingaround"
+      ],
+      [
+        13.34,
+        "lookingaround"
+      ],
+      [
+        13.5,
+        "lookingaround"
+      ],
+      [
+        13.67,
+        "lookingaround"
+      ],
+      [
+        13.84,
+        "lookingaround"
+      ],
+      [
+        14.0,
+        "lookingaround"
+      ],
+      [
+        14.17,
+        "lookingaround"
+      ],
+      [
+        14.5,
+        "lookingaround"
+      ],
+      [
+        14.67,
+        "lookingaround"
+      ],
+      [
+        14.84,
+        "lookingaround"
+      ],
+      [
+        15.01,
+        "lookingaround"
+      ],
+      [
+        15.17,
+        "lookingaround"
+      ],
+      [
+        15.34,
+        "lookingaround"
+      ],
+      [
+        15.51,
+        "lookingaround"
+      ],
+      [
+        15.67,
+        "lookingaround"
+      ],
+      [
+        15.84,
+        "lookingaround"
+      ],
+      [
+        16.01,
+        "lookingaround"
+      ],
+      [
+        16.17,
+        "lookingaround"
+      ],
+      [
+        16.34,
+        "lookingaround"
+      ],
+      [
+        16.84,
+        "lookingaround"
+      ],
+      [
+        17.01,
+        "lookingaround"
+      ],
+      [
+        17.17,
+        "lookingaround"
+      ],
+      [
+        17.34,
+        "lookingaround"
+      ],
+      [
+        17.51,
+        "lookingaround"
+      ],
+      [
+        17.67,
+        "lookingaround"
+      ],
+      [
+        17.84,
+        "lookingaround"
+      ],
+      [
+        18.01,
+        "lookingaround"
+      ],
+      [
+        18.17,
+        "lookingaround"
+      ],
+      [
+        18.34,
+        "lookingaround"
+      ],
+      [
+        19.01,
+        "lookingaround"
+      ],
+      [
+        19.17,
+        "lookingaround"
+      ],
+      [
+        19.34,
+        "lookingaround"
+      ],
+      [
+        19.51,
+        "lookingaround"
+      ],
+      [
+        19.67,
+        "lookingaround"
+      ],
+      [
+        19.84,
+        "lookingaround"
+      ],
+      [
+        20.01,
+        "lookingaround"
+      ],
+      [
+        20.17,
+        "lookingaround"
+      ],
+      [
+        20.51,
+        "lookingaround"
+      ],
+      [
+        20.67,
+        "lookingaround"
+      ],
+      [
+        20.84,
+        "lookingaround"
+      ],
+      [
+        21.01,
+        "lookingaround"
+      ],
+      [
+        21.17,
+        "lookingaround"
+      ],
+      [
+        21.34,
+        "lookingaround"
+      ],
+      [
+        21.51,
+        "lookingaround"
+      ],
+      [
+        22.01,
+        "lookingaround"
+      ],
+      [
+        22.17,
+        "lookingboard"
+      ],
+      [
+        22.34,
+        "lookingboard"
+      ],
+      [
+        22.51,
+        "lookingboard"
+      ],
+      [
+        22.67,
+        "lookingboard"
+      ],
+      [
+        22.84,
+        "lookingboard"
+      ],
+      [
+        23.17,
+        "lookingboard"
+      ],
+      [
+        23.51,
+        "lookingaround"
+      ],
+      [
+        24.01,
+        "lookingaround"
+      ],
+      [
+        24.17,
+        "lookingboard"
+      ],
+      [
+        24.34,
+        "lookingboard"
+      ],
+      [
+        24.84,
+        "lookingaround"
+      ],
+      [
+        25.18,
+        "lookingaround"
+      ],
+      [
+        25.34,
+        "lookingaround"
+      ],
+      [
+        26.51,
+        "lookingaround"
+      ],
+      [
+        26.68,
+        "lookingboard"
+      ],
+      [
+        26.84,
+        "lookingboard"
+      ],
+      [
+        27.01,
+        "lookingboard"
+      ],
+      [
+        27.18,
+        "lookingboard"
+      ],
+      [
+        27.34,
+        "lookingboard"
+      ],
+      [
+        27.51,
+        "lookingboard"
+      ],
+      [
+        27.68,
+        "lookingboard"
+      ],
+      [
+        27.84,
+        "lookingboard"
+      ],
+      [
+        28.01,
+        "lookingboard"
+      ],
+      [
+        28.34,
+        "lookingboard"
+      ],
+      [
+        28.51,
+        "lookingboard"
+      ],
+      [
+        28.68,
+        "lookingaround"
+      ],
+      [
+        28.84,
+        "lookingboard"
+      ]
+    ],
+    "14": [
+      [
+        28.01,
+        "lookingtelephone"
+      ],
+      [
+        28.18,
+        "lookingtelephone"
+      ],
+      [
+        28.34,
+        "lookingtelephone"
+      ],
+      [
+        28.51,
+        "lookingtelephone"
+      ],
+      [
+        28.68,
+        "lookingtelephone"
+      ],
+      [
+        28.84,
+        "lookingtelephone"
+      ]
+    ],
+    "15": [
+      [
+        28.01,
+        "lookingtelephone"
+      ],
+      [
+        28.18,
+        "lookingtelephone"
+      ],
+      [
+        28.51,
+        "lookingtelephone"
+      ],
+      [
+        28.68,
+        "lookingtelephone"
+      ],
+      [
+        28.84,
+        "lookingtelephone"
+      ]
+    ],
+    "16": [
+      [
+        28.51,
+        "lookingaround"
+      ],
+      [
+        28.68,
+        "lookingaround"
+      ]
+    ]
+  }
+}

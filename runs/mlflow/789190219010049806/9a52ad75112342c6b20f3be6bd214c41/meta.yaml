@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/Mustafa/Desktop/classroom_monitor/runs/mlflow/789190219010049806/9a52ad75112342c6b20f3be6bd214c41/artifacts
+end_time: 1777802669755
+entry_point_name: ''
+experiment_id: '789190219010049806'
+lifecycle_stage: active
+run_id: 9a52ad75112342c6b20f3be6bd214c41
+run_name: '1'
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777802554269
+status: 3
+tags: []
+user_id: Mustafa
